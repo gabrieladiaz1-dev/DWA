@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/CSS/Rstyle.css">
+  <style>
+    /* Estilos adicionales para el botón de volver */
+    .back-button {
+      width: 100%;
+      background: transparent;
+      color: var(--primary);
+      border: 2px solid var(--primary);
+      border-radius: 12px;
+      padding: 15px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      margin-top: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .back-button:hover {
+      background: var(--primary);
+      color: var(--white);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+    }
+
+    .button-group {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="register-container">
+    <div class="register-left">
+      <div class="logo-section">
+        <div class="logo-container">
+          <div class="logo-image">
+            <img src="IM/image.png" alt="JobPortal Logo">
+          </div>
+          <div class="logo-text">
+            JobPortal
+            <div class="logo-subtitle">Tu puerta al talento</div>
+          </div>
+        </div>
+        <h1 class="welcome-title">Crear cuenta</h1>
+        <p class="welcome-subtitle">Únese a la comunidad profesional más grande</p>
+      </div>
+      
+      <ul class="features-list">
+        <li>
+          <i class="fas fa-users"></i>
+          <span>Conecta con miles de profesionales</span>
+        </li>
+        <li>
+          <i class="fas fa-briefcase"></i>
+          <span>Encuentra oportunidades únicas</span>
+        </li>
+        <li>
+          <i class="fas fa-chart-line"></i>
+          <span>Impulsa tu carrera profesional</span>
+        </li>
+        <li>
+          <i class="fas fa-shield-alt"></i>
+          <span>Plataforma 100% segura</span>
+        </li>
+      </ul>
+    </div>
+
+    
+    <div class="register-right">
+      <div class="register-header">
+        <h2 class="register-title">Registrarse en JobPortal</h2>
+        <p class="register-subtitle">Complete su información para comenzar</p>
+      </div>
+
+      
+      <div class="role-selection">
+        <div class="role-option active" data-role="candidate">
+          <div class="role-icon">
+            <i class="fas fa-user-graduate"></i>
+          </div>
+          <div class="role-title">Buscando Trabajo</div>
+          <div class="role-description">Encuentra tu próximo empleo</div>
+        </div>
+        <div class="role-option" data-role="employer">
+          <div class="role-icon">
+            <i class="fas fa-building"></i>
+          </div>
+          <div class="role-title">Contratando</div>
+          <div class="role-description">Encuentra el talento ideal</div>
+        </div>
+      </div>
+
+      <form id="registerForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label class="form-label" for="firstName">Nombre</label>
+            <input type="text" class="form-control" id="firstName" placeholder="Tu nombre" required>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="lastName">Apellido</label>
+            <input type="text" class="form-control" id="lastName" placeholder="Tu apellido" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="email">Correo electrónico</label>
+          <input type="email" class="form-control" id="email" placeholder="tu@email.com" required>
+        </div>
+
+        
+        <div class="candidate-fields">
+          <div class="form-group">
+            <label class="form-label" for="location">Ubicación</label>
+            <input type="text" class="form-control" id="location" placeholder="Tu ciudad">
+          </div>
+        </div>
+
+        
+        <div class="employer-fields" style="display: none;">
+          <div class="form-group">
+            <label class="form-label" for="companyName">Nombre de la empresa</label>
+            <input type="text" class="form-control" id="companyName" placeholder="Nombre de tu empresa">
+          </div>
+         
+          <div class="form-group">
+            <label class="form-label" for="industry">Industria</label>
+            <input type="text" class="form-control" id="industry" placeholder="Ej: Tecnología, Salud, etc.">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="password">Contraseña</label>
+          <input type="password" class="form-control" id="password" placeholder="Mínimo 8 caracteres" required>
+          <div class="password-strength">Mínimo 8 caracteres</div>
+        </div>
+
+        <div class="terms-group">
+          <input type="checkbox" class="terms-checkbox" id="terms" required>
+          <label class="terms-label" for="terms">
+            Acepto los <a href="#">Términos de Servicio</a> y <a href="#">Política de Privacidad</a>
+          </label>
+        </div>
+
+        <div class="button-group">
+          <button type="submit" class="submit-btn">
+            Crear cuenta gratuita
+          </button>
+          
+          <!-- Botón para volver a Index.html -->
+          <button type="button" class="back-button" onclick="window.location.href='index.html'">
+            <i class="fas fa-arrow-left"></i>
+            Volver al Inicio
+          </button>
+        </div>
+      </form>
+
+      <div class="login-link">
+        ¿Ya tienes una cuenta? <a href="/Sesion.html">Inicia sesión</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    
+    document.querySelectorAll('.role-option').forEach(option => {
+      option.addEventListener('click', function() {
+        
+        document.querySelectorAll('.role-option').forEach(opt => {
+          opt.classList.remove('active');
+        });
+        
+        
+        this.classList.add('active');
+        
+        
+        const role = this.getAttribute('data-role');
+        if (role === 'candidate') {
+          document.querySelector('.candidate-fields').style.display = 'block';
+          document.querySelector('.employer-fields').style.display = 'none';
+        } else {
+          document.querySelector('.candidate-fields').style.display = 'none';
+          document.querySelector('.employer-fields').style.display = 'block';
+        }
+      });
+    });
+
+    
+    document.getElementById('registerForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const role = document.querySelector('.role-option.active').getAttribute('data-role');
+      const formData = {
+        firstName: document.getElementById('firstName').value,
+        lastName: document.getElementById('lastName').value,
+        email: document.getElementById('email').value,
+        password: document.getElementById('password').value,
+        role: role
+      };
+      
+      if (role === 'candidate') {
+        formData.location = document.getElementById('location').value;
+      } else {
+        formData.companyName = document.getElementById('companyName').value;
+        formData.industry = document.getElementById('industry').value;
+      }
+      
+      console.log('Datos del formulario:', formData);
+      alert('¡Cuenta creada exitosamente! Redirigiendo...');
+      
+    });
+
+    // Función adicional para redirección (opcional)
+    function redirectToIndex() {
+      window.location.href = 'index.html';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/CSS/Dstyle.css">
+
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="IM/image.png" class="logo-img" alt="JobPortal Logo">
+                JobPortal
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Inicio.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Empresas.html">Empresas</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="resourcesDropdown" role="button" data-bs-toggle="dropdown">
+                            Recursos
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-file-earmark-text me-2"></i>Crear CV</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-camera-video me-2"></i>Preparar Entrevistas</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-graph-up me-2"></i>Desarrollo Profesional</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-journal-text me-2"></i>Blog de Carrera</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <!-- Notificaciones -->
+                    <div class="dropdown me-3">
+                        <a class="btn btn-light position-relative" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="bi bi-bell"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger notification-badge">
+                                3
+                            </span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><h6 class="dropdown-header">Notificaciones</h6></li>
+                            <li><a class="dropdown-item" href="#"><small>Nueva oferta de trabajo: Desarrollador Frontend</small></a></li>
+                            <li><a class="dropdown-item" href="#"><small>Tu CV ha sido visto por 5 empresas</small></a></li>
+                            <li><a class="dropdown-item" href="#"><small>Recordatorio: Entrevista mañana a las 10:00</small></a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-center" href="#">Ver todas</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Perfil de usuario con icono -->
+                    <div class="dropdown">
+                        <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <div class="user-icon">
+                                <i class="bi bi-person-fill"></i>
+                            </div>
+                            <span class="d-none d-md-inline">Gaby Diaz</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-person me-2"></i>Mi Perfil</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-file-earmark-person me-2"></i>Mi CV</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-heart me-2"></i>Empleos Guardados</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-send me-2"></i>Mis Postulaciones</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-gear me-2"></i>Configuración</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-right me-2"></i>Cerrar Sesión</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Job Header -->
+    <section class="job-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="d-flex align-items-start">
+                        <div class="company-icon-large icon-developer">
+                            <i class="bi bi-code-slash"></i>
+                        </div>
+                        <div class="ms-4">
+                            <span class="job-type-badge job-type-remote">Remoto</span>
+                            <h1 class="display-5 fw-bold mb-3">Desarrollador Frontend Senior</h1>
+                            <div class="d-flex flex-wrap align-items-center mb-4">
+                                <h4 class="mb-0 me-3">TechCorp Solutions</h4>
+                                <div class="rating">
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-fill"></i>
+                                    <i class="bi bi-star-half"></i>
+                                    <span class="ms-1">4.5 (128 valoraciones)</span>
+                                </div>
+                            </div>
+                            <div class="d-flex flex-wrap">
+                                <span class="stats-badge"><i class="bi bi-geo-alt me-1"></i> Madrid, España</span>
+                                <span class="stats-badge"><i class="bi bi-currency-euro me-1"></i> 45,000 - 55,000</span>
+                                <span class="stats-badge"><i class="bi bi-clock me-1"></i> Publicado hace 2 días</span>
+                                <span class="stats-badge"><i class="bi bi-eye me-1"></i> 245 visualizaciones</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                    <button class="btn btn-success btn-lg me-2 mb-2">
+                        <i class="bi bi-send me-2"></i>Postularme ahora
+                    </button>
+                    <button class="btn btn-outline-primary btn-lg mb-2">
+                        <i class="bi bi-heart me-2"></i>Guardar
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Job Details -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <!-- Descripción del puesto -->
+                    <div class="detail-section">
+                        <h3 class="section-title">Descripción del Puesto</h3>
+                        <div class="card job-detail-card p-4">
+                            <p>En TechCorp Solutions buscamos un Desarrollador Frontend Senior para unirse a nuestro equipo de producto. Serás responsable de desarrollar interfaces de usuario modernas y responsivas para nuestras aplicaciones web y móviles.</p>
+                            <p class="mb-0">Trabajarás en un entorno ágil, colaborando estrechamente con diseñadores UX/UI, desarrolladores backend y el equipo de producto para crear experiencias de usuario excepcionales.</p>
+                        </div>
+                    </div>
+
+                    <!-- Responsabilidades -->
+                    <div class="detail-section">
+                        <h3 class="section-title">Responsabilidades</h3>
+                        <div class="card job-detail-card p-4">
+                            <div class="requirement-item">Desarrollar componentes frontend reutilizables y de alta calidad usando React y TypeScript</div>
+                            <div class="requirement-item">Colaborar con el equipo de diseño para implementar interfaces de usuario atractivas y funcionales</div>
+                            <div class="requirement-item">Optimizar aplicaciones para máxima velocidad y escalabilidad</div>
+                            <div class="requirement-item">Participar en revisiones de código y contribuir a mejorar las prácticas de desarrollo</div>
+                            <div class="requirement-item">Mantenerse actualizado con las últimas tendencias y tecnologías frontend</div>
+                            <div class="requirement-item">Trabajar en un entorno ágil, participando en ceremonias Scrum</div>
+                        </div>
+                    </div>
+
+                    <!-- Requisitos -->
+                    <div class="detail-section">
+                        <h3 class="section-title">Requisitos</h3>
+                        <div class="card job-detail-card p-4">
+                            <h5 class="mb-3">Requisitos obligatorios:</h5>
+                            <div class="requirement-item">+5 años de experiencia en desarrollo frontend</div>
+                            <div class="requirement-item">Experiencia sólida con React, TypeScript y HTML5/CSS3</div>
+                            <div class="requirement-item">Conocimientos de herramientas de build (Webpack, Vite)</div>
+                            <div class="requirement-item">Experiencia con testing (Jest, React Testing Library)</div>
+                            <div class="requirement-item">Conocimiento de metodologías ágiles (Scrum)</div>
+                            
+                            <h5 class="mb-3 mt-4">Requisitos deseables:</h5>
+                            <div class="requirement-item">Experiencia con Next.js o similares</div>
+                            <div class="requirement-item">Conocimientos de backend (Node.js, APIs REST)</div>
+                            <div class="requirement-item">Experiencia con herramientas de diseño (Figma)</div>
+                            <div class="requirement-item">Conocimiento de principios de UX/UI</div>
+                        </div>
+                    </div>
+
+                    <!-- Beneficios -->
+                    <div class="detail-section">
+                        <h3 class="section-title">Beneficios</h3>
+                        <div class="card job-detail-card p-4">
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="bi bi-laptop"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Trabajo remoto flexible</h6>
+                                    <p class="mb-0 text-muted">Posibilidad de trabajar 100% remoto o en modalidad híbrida</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="bi bi-graph-up"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Plan de desarrollo profesional</h6>
+                                    <p class="mb-0 text-muted">Presupuesto anual para formación y conferencias</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Seguro médico privado</h6>
+                                    <p class="mb-0 text-muted">Cobertura médica completa para ti y tu familia</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="bi bi-coin"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Salario competitivo + bonus</h6>
+                                    <p class="mb-0 text-muted">Paquete retributivo acorde a experiencia y resultados</p>
+                                </div>
+                            </div>
+                            <div class="benefit-item">
+                                <div class="benefit-icon">
+                                    <i class="bi bi-calendar-event"></i>
+                                </div>
+                                <div>
+                                    <h6 class="mb-1">Flexibilidad horaria</h6>
+                                    <p class="mb-0 text-muted">Jornada intensiva los viernes y horario flexible</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proceso de selección -->
+                    <div class="detail-section">
+                        <h3 class="section-title">Proceso de Selección</h3>
+                        <div class="card job-detail-card p-4">
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px;">1</div>
+                                <div>
+                                    <h6 class="mb-1">Revisión de CV</h6>
+                                    <p class="mb-0 text-muted">Revisaremos tu experiencia y habilidades (1-2 días)</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px;">2</div>
+                                <div>
+                                    <h6 class="mb-1">Entrevista técnica</h6>
+                                    <p class="mb-0 text-muted">Sesión de 60 minutos con el equipo técnico</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center mb-3">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px;">3</div>
+                                <div>
+                                    <h6 class="mb-1">Challenge técnico</h6>
+                                    <p class="mb-0 text-muted">Pequeño proyecto para evaluar habilidades prácticas</p>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3" style="width: 40px; height: 40px;">4</div>
+                                <div>
+                                    <h6 class="mb-1">Entrevista final</h6>
+                                    <p class="mb-0 text-muted">Conversación con el director de producto</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <!-- Información de la empresa -->
+                    <div class="card company-info-card p-4 mb-4">
+                        <h4 class="section-title">Sobre la Empresa</h4>
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="company-icon-small icon-developer">
+                                <i class="bi bi-code-slash"></i>
+                            </div>
+                            <div>
+                                <h5 class="mb-1">TechCorp Solutions</h5>
+                                <p class="text-muted mb-0">Tecnología · 150-500 empleados</p>
+                            </div>
+                        </div>
+                        <p class="mb-3">Empresa líder en desarrollo de software con más de 10 años de experiencia. Especializados en soluciones empresariales y aplicaciones móviles.</p>
+                        
+                        <div class="mb-3">
+                            <strong><i class="bi bi-globe me-2"></i>Sitio web:</strong>
+                            <a href="#" class="ms-1">www.techcorp-solutions.com</a>
+                        </div>
+                        <div class="mb-3">
+                            <strong><i class="bi bi-geo-alt me-2"></i>Ubicación:</strong>
+                            <span class="ms-1">Madrid, España</span>
+                        </div>
+                        <div class="mb-3">
+                            <strong><i class="bi bi-people me-2"></i>Tamaño:</strong>
+                            <span class="ms-1">150-500 empleados</span>
+                        </div>
+                        <div class="mb-3">
+                            <strong><i class="bi bi-award me-2"></i>Fundación:</strong>
+                            <span class="ms-1">2013</span>
+                        </div>
+                        
+                        <button class="btn btn-outline-primary w-100 mb-2">
+                            <i class="bi bi-building me-2"></i>Ver perfil de la empresa
+                        </button>
+                        <button class="btn btn-outline-primary w-100">
+                            <i class="bi bi-chat-dots me-2"></i>Foro de discusión
+                        </button>
+                    </div>
+
+                    <!-- Empleos similares -->
+                    <div class="card company-info-card p-4">
+                        <h4 class="section-title">Empleos Similares</h4>
+                        
+                        <div class="similar-job-card p-3">
+                            <div class="d-flex align-items-start">
+                                <div class="company-icon-small icon-developer">
+                                    <i class="bi bi-code-slash"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1">Frontend Developer</h6>
+                                    <p class="text-muted small mb-2">WebTech · Madrid</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="stats-badge">45,000€</span>
+                                        <button class="btn btn-outline-primary btn-sm">Ver</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="similar-job-card p-3">
+                            <div class="d-flex align-items-start">
+                                <div class="company-icon-small icon-developer">
+                                    <i class="bi bi-laptop"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1">React Developer</h6>
+                                    <p class="text-muted small mb-2">DevStudio · Remoto</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="stats-badge">42,000€</span>
+                                        <button class="btn btn-outline-primary btn-sm">Ver</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="similar-job-card p-3">
+                            <div class="d-flex align-items-start">
+                                <div class="company-icon-small icon-developer">
+                                    <i class="bi bi-phone"></i>
+                                </div>
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1">UI Developer</h6>
+                                    <p class="text-muted small mb-2">MobileFirst · Barcelona</p>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <span class="stats-badge">48,000€</span>
+                                        <button class="btn btn-outline-primary btn-sm">Ver</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-outline-primary w-100 mt-3">
+                            Ver más empleos similares
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="mb-4"><i class="bi bi-briefcase-fill me-2"></i>JobPortal</h4>
+                    <p class="mb-4">Conectamos talento con oportunidades profesionales. Miles de empresas confían en nosotros para encontrar a los mejores candidatos.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Enlaces rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html">Inicio</a></li>
+                        <li class="mb-2"><a href="busqueda.html">Búsqueda</a></li>
+                        <li class="mb-2"><a href="#">Publicar empleo</a></li>
+                        <li class="mb-2"><a href="#">Recursos</a></li>
+                        <li class="mb-2"><a href="#">Foros</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Empresas</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Registrar empresa</a></li>
+                        <li class="mb-2"><a href="#">Publicar empleo</a></li>
+                        <li class="mb-2"><a href="#">Buscar candidatos</a></li>
+                        <li class="mb-2"><a href="#">Planes y precios</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-4">Suscríbete a nuestro boletín</h5>
+                    <p class="mb-3">Recibe las últimas ofertas de empleo y consejos para tu carrera.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Tu correo electrónico">
+                        <button class="btn btn-primary" type="button">Suscribirse</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2023 JobPortal. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-decoration-none me-3">Política de privacidad</a>
+                    <a href="#" class="text-decoration-none">Términos de servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
