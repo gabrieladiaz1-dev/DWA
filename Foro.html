@@ -4,18 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Foros - TechCorp Solutions - JobPortal</title>
-    <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-    <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
     <link rel="stylesheet" href="/CSS/Fstyle.css">
 </head>
 <body>
-    <!-- Navbar -->
+    
     <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
         <div class="container">
             <a class="navbar-brand" href="index.html">
-                <!-- Logo personalizado -->
+                
                 <img src="IM/image.png" class="logo-img" alt="JobPortal Logo">
                 JobPortal
             </a>
@@ -44,7 +42,7 @@
                     </li>
                 </ul>
                 <div class="d-flex align-items-center">
-                    <!-- Notificaciones -->
+                    
                     <div class="dropdown me-3">
                         <a class="btn btn-light position-relative" href="#" role="button" data-bs-toggle="dropdown">
                             <i class="bi bi-bell"></i>
@@ -62,7 +60,7 @@
                         </ul>
                     </div>
                     
-                    <!-- Perfil de usuario con icono -->
+                    
                     <div class="dropdown">
                         <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
                             <div class="user-icon">
@@ -85,7 +83,7 @@
         </div>
     </nav>
 
-    <!-- Forum Header -->
+  
     <section class="forum-header">
         <div class="container">
             <div class="row align-items-center">
@@ -116,10 +114,10 @@
         </div>
     </section>
 
-    <!-- Forum Content -->
+    
     <section class="py-5">
         <div class="container">
-            <!-- Nuevo Debate Card -->
+          
             <div class="new-discussion-card">
                 <h4 class="section-title">Iniciar un Nuevo Debate</h4>
                 <form id="quickDiscussionForm">
@@ -151,16 +149,16 @@
                 </form>
             </div>
 
-            <!-- Categorías de Foros -->
+            
             <div class="row">
                 <div class="col-lg-8">
-                    <!-- Categoría: Proceso de Selección -->
+                    
                     <div class="forum-card">
                         <div class="forum-category">
                             <h4 class="mb-0"><i class="bi bi-person-check me-2"></i>Proceso de Selección</h4>
                         </div>
                         <div class="p-4">
-                            <!-- Debate 1 -->
+                           
                             <div class="discussion-card p-3">
                                 <div class="d-flex align-items-start">
                                     <div class="user-avatar">GD</div>
@@ -184,7 +182,7 @@
                                             </div>
                                         </div>
                                         
-                                        <!-- Comentarios -->
+                                        
                                         <div class="mt-3">
                                             <div class="comment-card">
                                                 <div class="d-flex align-items-start mb-2">
@@ -214,7 +212,7 @@
                                                 </div>
                                             </div>
                                             
-                                            <!-- Formulario de respuesta -->
+                                            
                                             <div class="reply-form">
                                                 <form>
                                                     <div class="mb-3">
@@ -231,7 +229,7 @@
                                 </div>
                             </div>
                             
-                            <!-- Debate 2 -->
+                            
                             <div class="discussion-card p-3">
                                 <div class="d-flex align-items-start">
                                     <div class="user-avatar">MS</div>
@@ -261,13 +259,13 @@
                         </div>
                     </div>
                     
-                    <!-- Categoría: Experiencia Laboral -->
+                    
                     <div class="forum-card">
                         <div class="forum-category">
                             <h4 class="mb-0"><i class="bi bi-briefcase me-2"></i>Experiencia Laboral</h4>
                         </div>
                         <div class="p-4">
-                            <!-- Debate 1 -->
+                           
                             <div class="discussion-card p-3">
                                 <div class="d-flex align-items-start">
                                     <div class="user-avatar">JR</div>
@@ -295,7 +293,7 @@
                                 </div>
                             </div>
                             
-                            <!-- Debate 2 -->
+                           
                             <div class="discussion-card p-3">
                                 <div class="d-flex align-items-start">
                                     <div class="user-avatar">LP</div>
@@ -326,9 +324,9 @@
                     </div>
                 </div>
                 
-                <!-- Sidebar -->
+                
                 <div class="col-lg-4">
-                    <!-- Estadísticas del Foro -->
+                    
                     <div class="forum-card p-4 mb-4">
                         <h4 class="section-title">Estadísticas del Foro</h4>
                         <div class="mb-3">
@@ -351,7 +349,7 @@
                         </div>
                     </div>
                     
-                    <!-- Categorías Populares -->
+                    
                     <div class="forum-card p-4 mb-4">
                         <h4 class="section-title">Categorías Populares</h4>
                         <div class="list-group list-group-flush">
@@ -378,7 +376,7 @@
                         </div>
                     </div>
                     
-                    <!-- Reglas del Foro -->
+                   
                     <div class="forum-card p-4">
                         <h4 class="section-title">Reglas del Foro</h4>
                         <ul class="rules-list">
@@ -412,7 +410,7 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    
     <footer class="footer">
         <div class="container">
             <div class="row">
@@ -466,13 +464,13 @@
         </div>
     </footer>
 
-    <!-- Bootstrap JS -->
+    
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
     
     <script>
-        // Sistema de likes
+        
         document.addEventListener('DOMContentLoaded', function() {
-            // Manejar likes
+            
             const likeButtons = document.querySelectorAll('.like-btn');
             likeButtons.forEach(button => {
                 button.addEventListener('click', function() {
@@ -488,14 +486,14 @@
                 });
             });
             
-            // Manejar formularios
+           
             document.getElementById('quickDiscussionForm').addEventListener('submit', function(e) {
                 e.preventDefault();
                 alert('¡Tu debate ha sido creado exitosamente!');
                 this.reset();
             });
             
-            // Manejar botones de responder
+            
             const replyButtons = document.querySelectorAll('.btn-outline-primary');
             replyButtons.forEach(button => {
                 button.addEventListener('click', function() {
