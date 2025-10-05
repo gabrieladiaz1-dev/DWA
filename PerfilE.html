@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil del Empleador - JobPortal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/CSS/Per.css">
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="/Empleador.html">
+                <img src="IM/image.png" class="logo-img" alt="JobPortal Logo">
+                JobPortal
+                <span class="employer-indicator">Empleador</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Empleador.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Suscribir.html">Registrar Empresa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Publicar.html">Publicar Empleo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/FoE.html">Foro</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                   
+                    <div class="dropdown me-3">
+                        <a class="btn btn-light position-relative rounded-circle" href="#" role="button" data-bs-toggle="dropdown" style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center;">
+                            <i class="bi bi-bell"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger notification-badge">
+                                8
+                            </span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><h6 class="dropdown-header">Notificaciones</h6></li>
+                            <li><a class="dropdown-item" href="#"><small>Nueva postulación: Desarrollador Frontend</small></a></li>
+                            <li><a class="dropdown-item" href="#"><small>5 candidatos vieron tu empleo hoy</small></a></li>
+                            <li><a class="dropdown-item" href="#"><small>Recordatorio: Entrevista mañana a las 11:00</small></a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-center" href="#">Ver todas</a></li>
+                        </ul>
+                    </div>
+                    
+                    
+                    <div class="dropdown">
+                        <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <div class="user-avatar">
+                                <i class="bi bi-building"></i>
+                            </div>
+                            <div class="d-none d-md-block text-start">
+                                <div class="fw-semibold" style="font-size: 0.9rem;">TechCorp Solutions</div>
+                                <div class="text-muted" style="font-size: 0.75rem;">Perfil</div>
+                            </div>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item active" href="/PerfilE.html"><i class="bi bi-building me-2"></i>Perfil de Empresa</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-file-text me-2"></i>Mis Publicaciones</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-people me-2"></i>Candidatos</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-right me-2"></i>Cerrar Sesión</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="profile-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-5 fw-bold mb-3">Mi Perfil</h1>
+                    <p class="lead mb-0">Gestiona tu información personal y de empresa</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <div class="d-flex flex-wrap justify-content-lg-end gap-2 mt-3 mt-lg-0">
+                        <span class="metric-badge"><i class="bi bi-check-circle me-1"></i> Plan Premium Activo</span>
+                        <span class="metric-badge"><i class="bi bi-clock me-1"></i> 45 días restantes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="profile-card">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="text-center">
+                        <div class="profile-avatar">
+                            <i class="bi bi-building"></i>
+                        </div>
+                        <h2 class="profile-name">TechCorp Solutions</h2>
+                        <p class="profile-role">Empresa de Tecnología</p>
+                        
+                        <div class="profile-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">12</div>
+                                <div class="stat-label">Empleos Activos</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">245</div>
+                                <div class="stat-label">Postulaciones</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">18</div>
+                                <div class="stat-label">Entrevistas</div>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-outline-primary w-100 mb-2">
+                            <i class="bi bi-camera me-2"></i>Cambiar Logo
+                        </button>
+                        
+                    </div>
+                </div>
+                
+                <div class="col-lg-8">
+                    <form id="profileForm">
+                        <h3 class="section-title">Información Personal</h3>
+                        
+                        <div class="form-grid mb-4">
+                            <div class="form-group">
+                                <label class="form-label" for="firstName">Nombre</label>
+                                <input type="text" class="form-control" id="firstName" value="Carlos" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="lastName">Apellido</label>
+                                <input type="text" class="form-control" id="lastName" value="Rodríguez" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group mb-4">
+                            <label class="form-label" for="email">Correo electrónico</label>
+                            <input type="email" class="form-control" id="email" value="carlos@techcorp.com" required>
+                        </div>
+                        
+                        <div class="form-group mb-4">
+                            <label class="form-label" for="phone">Teléfono</label>
+                            <input type="tel" class="form-control" id="phone" value="+34 612 345 678">
+                        </div>
+                        
+                        <h3 class="section-title">Información de la Empresa</h3>
+                        
+                        <div class="form-group mb-4">
+                            <label class="form-label" for="companyName">Nombre de la Empresa</label>
+                            <input type="text" class="form-control" id="companyName" value="TechCorp Solutions" required>
+                        </div>
+                        
+                        <div class="form-grid mb-4">
+                            <div class="form-group">
+                                <label class="form-label" for="industry">Industria</label>
+                                <select class="form-control" id="industry" required>
+                                    <option value="technology" selected>Tecnología</option>
+                                    <option value="health">Salud</option>
+                                    <option value="finance">Finanzas</option>
+                                    <option value="education">Educación</option>
+                                    <option value="marketing">Marketing</option>
+                                    <option value="other">Otro</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="companySize">Tamaño de la Empresa</label>
+                                <select class="form-control" id="companySize" required>
+                                    <option value="1-10">1-10 empleados</option>
+                                    <option value="11-50">11-50 empleados</option>
+                                    <option value="51-200" selected>51-200 empleados</option>
+                                    <option value="201-500">201-500 empleados</option>
+                                    <option value="501-1000">501-1000 empleados</option>
+                                    <option value="1000+">Más de 1000 empleados</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group mb-4">
+                            <label class="form-label" for="location">Ubicación</label>
+                            <input type="text" class="form-control" id="location" value="Madrid, España">
+                        </div>
+                        
+                        <div class="form-group mb-4">
+                            <label class="form-label" for="foundedYear">Año de Fundación</label>
+                            <input type="number" class="form-control" id="foundedYear" value="2015" min="1900" max="2023">
+                        </div>
+                        
+                        <div class="form-group mb-4">
+                            <label class="form-label" for="companyDescription">Descripción de la Empresa</label>
+                            <textarea class="form-control" id="companyDescription" rows="4" placeholder="Describe tu empresa, misión y valores...">Empresa líder en desarrollo de software con más de 8 años de experiencia. Especializados en soluciones empresariales y aplicaciones móviles. Nuestra misión es transformar ideas en soluciones tecnológicas innovadoras.</textarea>
+                        </div>
+                        
+                        <h3 class="section-title">Configuración de Cuenta</h3>
+                        
+                        <div class="form-group mb-4">
+                            <label class="form-label" for="currentPassword">Contraseña Actual</label>
+                            <input type="password" class="form-control" id="currentPassword" placeholder="Ingresa tu contraseña actual">
+                        </div>
+                        
+                        <div class="form-grid mb-4">
+                            <div class="form-group">
+                                <label class="form-label" for="newPassword">Nueva Contraseña</label>
+                                <input type="password" class="form-control" id="newPassword" placeholder="Mínimo 8 caracteres">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="confirmPassword">Confirmar Contraseña</label>
+                                <input type="password" class="form-control" id="confirmPassword" placeholder="Repite la nueva contraseña">
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex justify-content-between align-items-center mt-4">
+                            <button type="button" class="btn btn-outline-primary" id="cancelBtn">
+                                Cancelar
+                            </button>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-check-lg me-2"></i>Guardar Cambios
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="mb-4"><i class="bi bi-briefcase-fill me-2"></i>JobPortal</h4>
+                    <p class="mb-4">Conectamos empresas con el mejor talento profesional. Miles de candidatos confían en nosotros para encontrar oportunidades de carrera.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Empleadores</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index-empleador.html">Inicio</a></li>
+                        <li class="mb-2"><a href="publicar-empleo.html">Publicar Empleo</a></li>
+                        <li class="mb-2"><a href="candidatos.html">Buscar Candidatos</a></li>
+                        <li class="mb-2"><a href="registrar-empresa.html">Mi Empresa</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Recursos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Blog para Empleadores</a></li>
+                        <li class="mb-2"><a href="#">Guías de Contratación</a></li>
+                        <li class="mb-2"><a href="#">Plantillas de Entrevista</a></li>
+                        <li class="mb-2"><a href="#">Centro de Ayuda</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-4">Soporte para Empleadores</h5>
+                    <p class="mb-3">¿Necesitas ayuda con tu cuenta de empleador?</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Tu correo electrónico">
+                        <button class="btn btn-primary" type="button">Contactar Soporte</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 JobPortal. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-decoration-none me-3">Política de privacidad</a>
+                    <a href="#" class="text-decoration-none">Términos de servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            
+            document.getElementById('profileForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                
+                const firstName = document.getElementById('firstName').value;
+                const lastName = document.getElementById('lastName').value;
+                const email = document.getElementById('email').value;
+                const companyName = document.getElementById('companyName').value;
+                
+                if (!firstName || !lastName || !email || !companyName) {
+                    alert('Por favor, completa todos los campos obligatorios');
+                    return;
+                }
+                
+                
+                const newPassword = document.getElementById('newPassword').value;
+                const confirmPassword = document.getElementById('confirmPassword').value;
+                
+                if (newPassword && newPassword !== confirmPassword) {
+                    alert('Las contraseñas no coinciden');
+                    return;
+                }
+                
+                
+                alert('¡Perfil actualizado exitosamente!');
+            });
+            
+            
+            document.getElementById('cancelBtn').addEventListener('click', function() {
+                if (confirm('¿Estás seguro de que deseas descartar los cambios?')) {
+                    document.getElementById('profileForm').reset();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

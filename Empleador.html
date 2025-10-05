@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Control</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+     <link rel="stylesheet" href="/CSS/EMstyle.css">
+</head>
+<body>
+   
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index-empleador.html">
+                <img src="IM/image.png" class="logo-img" alt="JobPortal Logo">
+                JobPortal
+                <span class="employer-indicator">Empleador</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/Empleador.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Suscribir.html">Registrar Empresa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Publicar.html">Publicar Empleo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/FoE.html">Foro</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                   
+                    <div class="dropdown me-3">
+                        <a class="btn btn-light position-relative rounded-circle" href="#" role="button" data-bs-toggle="dropdown" style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center;">
+                            <i class="bi bi-bell"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger notification-badge">
+                                8
+                            </span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><h6 class="dropdown-header">Notificaciones</h6></li>
+                            <li><a class="dropdown-item" href="#"><small>Nueva postulación: Desarrollador Frontend</small></a></li>
+                            <li><a class="dropdown-item" href="#"><small>5 candidatos vieron tu empleo hoy</small></a></li>
+                            <li><a class="dropdown-item" href="#"><small>Recordatorio: Entrevista mañana a las 11:00</small></a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-center" href="#">Ver todas</a></li>
+                        </ul>
+                    </div>
+                    
+                    
+                    <div class="dropdown">
+                        <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <div class="user-avatar">
+                                <i class="bi bi-building"></i>
+                            </div>
+                            <div class="d-none d-md-block text-start">
+                                <div class="fw-semibold" style="font-size: 0.9rem;">TechCorp Solutions</div>
+                                <div class="text-muted" style="font-size: 0.75rem;">Inicio</div>
+                            </div>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="/PerfilE.html"><i class="bi bi-building me-2"></i>Perfil de Empresa</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-file-text me-2"></i>Mis Publicaciones</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-people me-2"></i>Candidatos</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-right me-2"></i>Cerrar Sesión</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="dashboard-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-5 fw-bold mb-3">Panel de Control</h1>
+                    <p class="lead mb-0">Gestiona tu empresa, publica empleos y encuentra el talento perfecto</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <div class="d-flex flex-wrap justify-content-lg-end gap-2 mt-3 mt-lg-0">
+                        <span class="metric-badge"><i class="bi bi-check-circle me-1"></i> Plan Premium Activo</span>
+                        <span class="metric-badge"><i class="bi bi-clock me-1"></i> 45 días restantes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="container">
+        <div class="welcome-card">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h3 class="fw-bold mb-2">¡Bienvenido de nuevo, TechCorp Solutions!</h3>
+                    <p class="text-muted mb-0">Tu empresa ha recibido <strong>245 postulaciones</strong> este mes y tiene <strong>12 empleos activos</strong> publicados.</p>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <a href="publicar-empleo.html" class="btn btn-success btn-lg">
+                        <i class="bi bi-plus-circle me-2"></i>Publicar Nuevo Empleo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="container py-4">
+        <div class="row g-4">
+            <div class="col-md-3 col-sm-6">
+                <div class="card stats-card stats-card-primary h-100">
+                    <div class="card-body p-4">
+                        <div class="stats-icon stats-icon-primary">
+                            <i class="bi bi-briefcase"></i>
+                        </div>
+                        <div class="stats-number">12</div>
+                        <p class="text-muted mb-0">Empleos Activos</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="card stats-card stats-card-success h-100">
+                    <div class="card-body p-4">
+                        <div class="stats-icon stats-icon-success">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <div class="stats-number">245</div>
+                        <p class="text-muted mb-0">Postulaciones</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="card stats-card stats-card-warning h-100">
+                    <div class="card-body p-4">
+                        <div class="stats-icon stats-icon-warning">
+                            <i class="bi bi-calendar-check"></i>
+                        </div>
+                        <div class="stats-number">18</div>
+                        <p class="text-muted mb-0">Entrevistas</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="card stats-card stats-card-info h-100">
+                    <div class="card-body p-4">
+                        <div class="stats-icon stats-icon-info">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <div class="stats-number">8</div>
+                        <p class="text-muted mb-0">Contrataciones</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5">
+        <div class="row">
+         
+            <div class="col-lg-4 mb-5">
+                <h3 class="section-title">Acciones Rápidas</h3>
+                <div class="row g-4">
+                    <div class="col-12">
+                        <div class="card action-card p-4 text-center h-100">
+                            <div class="action-icon mx-auto">
+                                <i class="bi bi-plus-lg"></i>
+                            </div>
+                            <h5>Publicar Empleo</h5>
+                            <p class="text-muted small mb-3">Crea una nueva oferta de trabajo para atraer talento calificado.</p>
+                            <a href="publicar-empleo.html" class="btn btn-primary w-100">Comenzar</a>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="card action-card p-4 text-center h-100">
+                            <div class="action-icon mx-auto">
+                                <i class="bi bi-building"></i>
+                            </div>
+                            <h5>Registrar Empresa</h5>
+                            <p class="text-muted small mb-3">Completa el perfil de tu empresa para aumentar tu visibilidad.</p>
+                            <a href="registrar-empresa.html" class="btn btn-primary w-100">Completar Perfil</a>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="card action-card p-4 text-center h-100">
+                            <div class="action-icon mx-auto">
+                                <i class="bi bi-people"></i>
+                            </div>
+                            <h5>Gestionar Candidatos</h5>
+                            <p class="text-muted small mb-3">Revisa y organiza las postulaciones recibidas.</p>
+                            <a href="candidatos.html" class="btn btn-primary w-100">Ver Candidatos</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="col-lg-8">
+                
+                <div class="mb-5">
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h3 class="section-title mb-0">Tus Empleos Activos</h3>
+                        <a href="#" class="btn btn-outline-primary btn-sm">Ver todos</a>
+                    </div>
+
+                    
+                    <div class="card job-card p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h4 class="mb-1">Desarrollador Frontend Senior</h4>
+                                <p class="text-muted mb-2">Publicado: 15 Nov 2023 · Expira: 15 Dic 2023</p>
+                            </div>
+                            <span class="job-status status-active">Activo</span>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Postulaciones:</span>
+                                    <strong>45</strong>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Visualizaciones:</span>
+                                    <strong>1,245</strong>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Candidatos Favoritos:</span>
+                                    <strong>12</strong>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <span class="text-muted">Tasa de Conversión:</span>
+                                    <strong>8.2%</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <button class="btn btn-outline-primary btn-sm me-2">Ver Postulaciones</button>
+                                <button class="btn btn-outline-secondary btn-sm">Editar</button>
+                            </div>
+                            <div class="dropdown">
+                                <button class="btn btn-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                    Acciones
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Pausar</a></li>
+                                    <li><a class="dropdown-item" href="#">Renovar</a></li>
+                                    <li><a class="dropdown-item" href="#">Duplicar</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item text-danger" href="#">Cerrar</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                 
+                    <div class="card job-card p-4">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div>
+                                <h4 class="mb-1">Diseñador UX/UI</h4>
+                                <p class="text-muted mb-2">Publicado: 10 Nov 2023 · Expira: 10 Dic 2023</p>
+                            </div>
+                            <span class="job-status status-active">Activo</span>
+                        </div>
+                        <div class="row mb-3">
+                            <div class="col-md-6">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Postulaciones:</span>
+                                    <strong>28</strong>
+                                </div>
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Visualizaciones:</span>
+                                    <strong>892</strong>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="d-flex justify-content-between mb-2">
+                                    <span class="text-muted">Candidatos Favoritos:</span>
+                                    <strong>8</strong>
+                                </div>
+                                <div class="d-flex justify-content-between">
+                                    <span class="text-muted">Tasa de Conversión:</span>
+                                    <strong>6.5%</strong>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <button class="btn btn-outline-primary btn-sm me-2">Ver Postulaciones</button>
+                                <button class="btn btn-outline-secondary btn-sm">Editar</button>
+                            </div>
+                            <div class="dropdown">
+                                <button class="btn btn-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                    Acciones
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Pausar</a></li>
+                                    <li><a class="dropdown-item" href="#">Renovar</a></li>
+                                    <li><a class="dropdown-item" href="#">Duplicar</a></li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item text-danger" href="#">Cerrar</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div>
+                    <h3 class="section-title">Postulaciones Recientes</h3>
+                    <div class="card p-4">
+                        <div class="candidate-card p-3">
+                            <div class="d-flex align-items-center">
+                                <div class="user-avatar">CR</div>
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1">Carlos Rodríguez</h6>
+                                    <p class="text-muted mb-1 small">Desarrollador Frontend Senior · Postulado hace 2 horas</p>
+                                    <div class="d-flex align-items-center">
+                                        <span class="badge bg-primary me-2">⭐ 4.8/5</span>
+                                        <span class="text-muted small">Coincidencia: 92%</span>
+                                    </div>
+                                </div>
+                                <div class="text-end">
+                                    <button class="btn btn-outline-primary btn-sm me-1">Ver CV</button>
+                                    <button class="btn btn-primary btn-sm">Contactar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="candidate-card p-3">
+                            <div class="d-flex align-items-center">
+                                <div class="user-avatar" style="background: linear-gradient(135deg, #2ecc71, #27ae60);">AM</div>
+                                <div class="flex-grow-1">
+                                    <h6 class="mb-1">Ana Martínez</h6>
+                                    <p class="text-muted mb-1 small">Diseñadora UX/UI · Postulado hace 5 horas</p>
+                                    <div class="d-flex align-items-center">
+                                        <span class="badge bg-primary me-2">⭐ 4.6/5</span>
+                                        <span class="text-muted small">Coincidencia: 87%</span>
+                                    </div>
+                                </div>
+                                <div class="text-end">
+                                    <button class="btn btn-outline-primary btn-sm me-1">Ver CV</button>
+                                    <button class="btn btn-primary btn-sm">Contactar</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="text-center mt-3">
+                            <a href="candidatos.html" class="btn btn-outline-primary">Ver todas las postulaciones</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="mb-4"><i class="bi bi-briefcase-fill me-2"></i>JobPortal</h4>
+                    <p class="mb-4">Conectamos empresas con el mejor talento profesional. Miles de candidatos confían en nosotros para encontrar oportunidades de carrera.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Empleadores</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index-empleador.html">Inicio</a></li>
+                        <li class="mb-2"><a href="publicar-empleo.html">Publicar Empleo</a></li>
+                        <li class="mb-2"><a href="candidatos.html">Buscar Candidatos</a></li>
+                        <li class="mb-2"><a href="registrar-empresa.html">Mi Empresa</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Recursos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Blog para Empleadores</a></li>
+                        <li class="mb-2"><a href="#">Guías de Contratación</a></li>
+                        <li class="mb-2"><a href="#">Plantillas de Entrevista</a></li>
+                        <li class="mb-2"><a href="#">Centro de Ayuda</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-4">Soporte para Empleadores</h5>
+                    <p class="mb-3">¿Necesitas ayuda con tu cuenta de empleador?</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Tu correo electrónico">
+                        <button class="btn btn-primary" type="button">Contactar Soporte</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 JobPortal. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-decoration-none me-3">Política de privacidad</a>
+                    <a href="#" class="text-decoration-none">Términos de servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

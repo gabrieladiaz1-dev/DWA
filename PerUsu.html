@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Perfil - JobPortal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="/CSS/Pusu.css">
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="IM/image.png" class="logo-img" alt="JobPortal Logo">
+                JobPortal
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/Inicio.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Empresas.html">Empresas</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="resourcesDropdown" role="button" data-bs-toggle="dropdown">
+                            Recursos
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-file-earmark-text me-2"></i>Crear CV</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-camera-video me-2"></i>Preparar Entrevistas</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-graph-up me-2"></i>Desarrollo Profesional</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-journal-text me-2"></i>Blog de Carrera</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                   
+                    <div class="dropdown me-3">
+                        <a class="btn btn-light position-relative" href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="bi bi-bell"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger notification-badge">
+                                3
+                            </span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><h6 class="dropdown-header">Notificaciones</h6></li>
+                            <li><a class="dropdown-item" href="#"><small>Nueva oferta de trabajo: Desarrollador Frontend</small></a></li>
+                            <li><a class="dropdown-item" href="#"><small>Tu CV ha sido visto por 5 empresas</small></a></li>
+                            <li><a class="dropdown-item" href="#"><small>Recordatorio: Entrevista mañana a las 10:00</small></a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-center" href="#">Ver todas</a></li>
+                        </ul>
+                    </div>
+                    
+                    
+                    <div class="dropdown">
+                        <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <div class="user-icon">
+                                <i class="bi bi-person-fill"></i>
+                            </div>
+                            <span class="d-none d-md-inline">Gaby Diaz</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="/PerUsu.html"><i class="bi bi-person me-2"></i>Mi Perfil</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-heart me-2"></i>Empleos Guardados</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-send me-2"></i>Mis Postulaciones</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-right me-2"></i>Cerrar Sesión</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="profile-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-5 fw-bold mb-3">Mi Perfil</h1>
+                    <p class="lead mb-0">Gestiona tu información personal y profesional</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <div class="d-flex flex-wrap justify-content-lg-end gap-2 mt-3 mt-lg-0">
+                        <span class="badge bg-success"><i class="bi bi-check-circle me-1"></i> Perfil Completado 85%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="profile-card">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="text-center">
+                        <div class="profile-avatar">
+                            <i class="bi bi-person-fill"></i>
+                        </div>
+                        <h2 class="profile-name">Gaby Diaz</h2>
+                        <p class="profile-title">Desarrollador Frontend</p>
+                        
+                        <div class="profile-stats">
+                            <div class="stat-item">
+                                <div class="stat-number">12</div>
+                                <div class="stat-label">Postulaciones</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">5</div>
+                                <div class="stat-label">Entrevistas</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">8</div>
+                                <div class="stat-label">Empleos Guardados</div>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-outline-primary w-100 mb-2">
+                            <i class="bi bi-camera me-2"></i>Cambiar Foto
+                        </button>
+                        <button class="btn btn-outline-primary w-100">
+                            <i class="bi bi-eye me-2"></i>Vista Previa CV
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="col-lg-8">
+                    <form id="profileForm">
+                        <h3 class="section-title">Información Personal</h3>
+                        
+                        <div class="form-grid mb-4">
+                            <div class="form-group">
+                                <label class="form-label" for="firstName">Nombre</label>
+                                <input type="text" class="form-control" id="firstName" placeholder="Ingresa tu nombre">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="lastName">Apellido</label>
+                                <input type="text" class="form-control" id="lastName" placeholder="Ingresa tu apellido">
+                            </div>
+                        </div>
+                        
+                        <div class="form-grid mb-4">
+                            <div class="form-group">
+                                <label class="form-label" for="email">Correo electrónico</label>
+                                <input type="email" class="form-control" id="email" placeholder="tu@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Teléfono</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="+34 612 345 678">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group mb-4">
+                            <label class="form-label" for="bio">Biografía Profesional</label>
+                            <textarea class="form-control" id="bio" rows="3" placeholder="Describe tu experiencia, habilidades y objetivos profesionales..."></textarea>
+                        </div>
+
+                        
+                        <h3 class="section-title">Formación Académica</h3>
+                        
+                        <div class="form-section">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label class="form-label">Carrera/Estudio</label>
+                                    <input type="text" class="form-control" placeholder="Ej: Ingeniería en Sistemas">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Institución</label>
+                                    <input type="text" class="form-control" placeholder="Ej: Universidad Nacional">
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Descripción</label>
+                                <textarea class="form-control" rows="2" placeholder="Describe tu formación, logros o especializaciones..."></textarea>
+                            </div>
+                            
+                            <button type="button" class="btn btn-outline-primary w-100">
+                                <i class="bi bi-plus-circle me-2"></i>Agregar Otra Formación
+                            </button>
+                        </div>
+
+                     
+                        <h3 class="section-title">Áreas de Especialización</h3>
+                        
+                        <div class="form-section">
+                            <div class="form-group">
+                                <label class="form-label">Carrera Principal</label>
+                                <select class="form-control">
+                                    <option value="">Selecciona tu carrera</option>
+                                    <option value="ingenieria">Ingeniería</option>
+                                    <option value="medicina">Medicina</option>
+                                    <option value="derecho">Derecho</option>
+                                    <option value="administracion">Administración</option>
+                                    <option value="informatica">Informática</option>
+                                    <option value="marketing">Marketing</option>
+                                    <option value="diseno">Diseño</option>
+                                    <option value="educacion">Educación</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label">Especialidades</label>
+                                <div class="mb-3" id="specialtiesContainer">
+                                    
+                                </div>
+                                <div class="input-group">
+                                    <input type="text" class="form-control" id="specialtyInput" placeholder="Ej: Desarrollo Frontend, UX/UI, etc.">
+                                    <button class="btn btn-outline-primary" type="button" id="addSpecialtyBtn">
+                                        <i class="bi bi-plus-lg"></i> Agregar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                       
+                        <h3 class="section-title">Mi Currículum Vitae</h3>
+                        
+                        <div class="form-section">
+                            <div class="cv-preview">
+                                <i class="bi bi-file-earmark-pdf"></i>
+                                <p class="mb-2">Sube tu CV en formato PDF</p>
+                                <small class="text-muted">Tamaño máximo: 5MB</small>
+                            </div>
+                            <div class="d-flex gap-2">
+                                <button type="button" class="btn btn-outline-primary flex-fill">
+                                    <i class="bi bi-upload me-2"></i>Subir CV
+                                </button>
+                                <button type="button" class="btn btn-outline-primary flex-fill">
+                                    <i class="bi bi-download me-2"></i>Descargar Plantilla
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <h3 class="section-title">Configuración de Cuenta</h3>
+                        
+                        <div class="form-group mb-4">
+                            <label class="form-label" for="currentPassword">Contraseña Actual</label>
+                            <input type="password" class="form-control" id="currentPassword" placeholder="Ingresa tu contraseña actual">
+                        </div>
+                        
+                        <div class="form-grid mb-4">
+                            <div class="form-group">
+                                <label class="form-label" for="newPassword">Nueva Contraseña</label>
+                                <input type="password" class="form-control" id="newPassword" placeholder="Mínimo 8 caracteres">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="confirmPassword">Confirmar Contraseña</label>
+                                <input type="password" class="form-control" id="confirmPassword" placeholder="Repite la nueva contraseña">
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex justify-content-between align-items-center mt-4">
+                            <button type="button" class="btn btn-outline-primary" id="cancelBtn">
+                                Cancelar
+                            </button>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-check-lg me-2"></i>Guardar Cambios
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ 
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="mb-4"><i class="bi bi-briefcase-fill me-2"></i>JobPortal</h4>
+                    <p class="mb-4">Conectamos talento con oportunidades profesionales. Miles de empresas confían en nosotros para encontrar a los mejores candidatos.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Enlaces rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html">Inicio</a></li>
+                        <li class="mb-2"><a href="busqueda.html">Búsqueda de empleo</a></li>
+                        <li class="mb-2"><a href="#">Publicar empleo</a></li>
+                        <li class="mb-2"><a href="#">Recursos</a></li>
+                        <li class="mb-2"><a href="#">Foros</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Empresas</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Registrar empresa</a></li>
+                        <li class="mb-2"><a href="#">Publicar empleo</a></li>
+                        <li class="mb-2"><a href="#">Buscar candidatos</a></li>
+                        <li class="mb-2"><a href="#">Planes y precios</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-4">Suscríbete a nuestro boletín</h5>
+                    <p class="mb-3">Recibe las últimas ofertas de empleo y consejos para tu carrera.</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Tu correo electrónico">
+                        <button class="btn btn-primary" type="button">Suscribirse</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 JobPortal. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-decoration-none me-3">Política de privacidad</a>
+                    <a href="#" class="text-decoration-none">Términos de servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+           
+            document.getElementById('profileForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                
+                const firstName = document.getElementById('firstName').value;
+                const lastName = document.getElementById('lastName').value;
+                const email = document.getElementById('email').value;
+                
+                if (!firstName || !lastName || !email) {
+                    alert('Por favor, completa todos los campos obligatorios');
+                    return;
+                }
+                
+                
+                const newPassword = document.getElementById('newPassword').value;
+                const confirmPassword = document.getElementById('confirmPassword').value;
+                
+                if (newPassword && newPassword !== confirmPassword) {
+                    alert('Las contraseñas no coinciden');
+                    return;
+                }
+                
+               
+                alert('¡Perfil actualizado exitosamente!');
+            });
+            
+            
+            document.getElementById('cancelBtn').addEventListener('click', function() {
+                if (confirm('¿Estás seguro de que deseas descartar los cambios?')) {
+                    document.getElementById('profileForm').reset();
+                }
+            });
+            
+           
+            document.getElementById('addSkillBtn').addEventListener('click', function() {
+                const skillInput = document.getElementById('skillInput');
+                const skill = skillInput.value.trim();
+                
+                if (skill) {
+                    const skillTag = document.createElement('span');
+                    skillTag.className = 'skill-tag';
+                    skillTag.innerHTML = `${skill} <span class="remove-skill">&times;</span>`;
+                    
+                    document.getElementById('skillsContainer').appendChild(skillTag);
+                    skillInput.value = '';
+                    
+                    
+                    skillTag.querySelector('.remove-skill').addEventListener('click', function() {
+                        skillTag.remove();
+                    });
+                }
+            });
+            
+            
+            document.getElementById('addSpecialtyBtn').addEventListener('click', function() {
+                const specialtyInput = document.getElementById('specialtyInput');
+                const specialty = specialtyInput.value.trim();
+                
+                if (specialty) {
+                    const specialtyTag = document.createElement('span');
+                    specialtyTag.className = 'skill-tag';
+                    specialtyTag.innerHTML = `${specialty} <span class="remove-skill">&times;</span>`;
+                    
+                    document.getElementById('specialtiesContainer').appendChild(specialtyTag);
+                    specialtyInput.value = '';
+                    
+                    
+                    specialtyTag.querySelector('.remove-skill').addEventListener('click', function() {
+                        specialtyTag.remove();
+                    });
+                }
+            });
+            
+           
+            document.getElementById('skillInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    document.getElementById('addSkillBtn').click();
+                }
+            });
+            
+            document.getElementById('specialtyInput').addEventListener('keypress', function(e) {
+                if (e.key === 'Enter') {
+                    e.preventDefault();
+                    document.getElementById('addSpecialtyBtn').click();
+                }
+            });
+        });
+    </script>
+</body>
+</html>

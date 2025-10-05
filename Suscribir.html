@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Empresa - JobPortal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/CSS/Ustyle.css">
+
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index-empleador.html">
+                <img src="IM/image.png" class="logo-img" alt="JobPortal Logo">
+                JobPortal
+                <span class="employer-indicator">Empleador</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Empleador.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/Suscribir.html">Registrar Empresa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Publicar.html">Publicar Empleo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/FoE.html">Foro</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                   
+                    <div class="dropdown me-3">
+                        <a class="btn btn-light position-relative rounded-circle" href="#" role="button" data-bs-toggle="dropdown" style="width: 45px; height: 45px; display: flex; align-items: center; justify-content: center;">
+                            <i class="bi bi-bell"></i>
+                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger notification-badge">
+                                3
+                            </span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><h6 class="dropdown-header">Notificaciones</h6></li>
+                            <li><a class="dropdown-item" href="#"><small>Recordatorio: Completa tu perfil de empresa</small></a></li>
+                            <li><a class="dropdown-item" href="#"><small>Nueva función: Análisis de candidatos</small></a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item text-center" href="#">Ver todas</a></li>
+                        </ul>
+                    </div>
+                    
+                   
+                    <div class="dropdown">
+                        <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <div class="user-avatar">
+                                <i class="bi bi-building"></i>
+                            </div>
+                            <div class="d-none d-md-block text-start">
+                                <div class="fw-semibold" style="font-size: 0.9rem;">TechCorp Solutions</div>
+                                <div class="text-muted" style="font-size: 0.75rem;">Registro</div>
+                            </div>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="/PerfilE.html"><i class="bi bi-building me-2"></i>Perfil de Empresa</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-file-text me-2"></i>Mis Publicaciones</a></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-people me-2"></i>Candidatos</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-right me-2"></i>Cerrar Sesión</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+   
+    <section class="registration-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-5 fw-bold mb-3">Registrar Mi Empresa</h1>
+                    <p class="lead mb-0">Completa la información de tu empresa para comenzar a publicar empleos y encontrar talento</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <div class="d-flex flex-wrap justify-content-lg-end gap-2 mt-3 mt-lg-0">
+                        <span class="badge bg-light text-dark"><i class="bi bi-clock me-1"></i> 15-20 min</span>
+                        <span class="badge bg-light text-dark"><i class="bi bi-save me-1"></i> Guarda tu progreso</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="container mb-5">
+        <div class="progress-steps">
+            <div class="step active">
+                <div class="step-number">1</div>
+                <div class="step-label">Información Básica</div>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-label">Detalles de la Empresa</div>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-label">Cultura y Valores</div>
+            </div>
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-label">Revisar y Enviar</div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="registration-card">
+                   
+                    <div class="form-section">
+                        <h3 class="section-title">Información Básica de la Empresa</h3>
+                        <div class="row">
+                            <div class="col-md-4 mb-4">
+                                <div class="logo-upload" id="logoUpload">
+                                    <div class="logo-preview">
+                                        <i class="bi bi-building display-4 text-muted"></i>
+                                    </div>
+                                    <div class="mb-2">
+                                        <i class="bi bi-cloud-arrow-up fs-4 text-primary"></i>
+                                    </div>
+                                    <p class="small text-muted mb-0">Haz clic para subir el logo de tu empresa</p>
+                                    <p class="small text-muted">PNG, JPG (Máx. 2MB)</p>
+                                    <input type="file" id="logoInput" accept="image/*" class="d-none">
+                                </div>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label for="companyName" class="form-label">Nombre de la Empresa *</label>
+                                        <input type="text" class="form-control" id="companyName" placeholder="Ej: TechCorp Solutions" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="sector" class="form-label">Sector Industrial *</label>
+                                        <select class="form-select" id="sector" required>
+                                            <option value="">Seleccionar sector</option>
+                                            <option>Tecnología</option>
+                                            <option>Salud</option>
+                                            <option>Finanzas</option>
+                                            <option>Educación</option>
+                                            <option>Marketing</option>
+                                            <option>Ventas</option>
+                                            <option>Recursos Humanos</option>
+                                            <option>Ingeniería</option>
+                                            <option>Diseño</option>
+                                            <option>Legal</option>
+                                            <option>Otro</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="foundationYear" class="form-label">Año de Fundación</label>
+                                        <input type="number" class="form-control" id="foundationYear" placeholder="Ej: 2013" min="1900" max="2023">
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label for="companySize" class="form-label">Tamaño de la Empresa *</label>
+                                        <select class="form-select" id="companySize" required>
+                                            <option value="">Seleccionar tamaño</option>
+                                            <option>1-10 empleados</option>
+                                            <option>11-50 empleados</option>
+                                            <option>51-200 empleados</option>
+                                            <option>201-500 empleados</option>
+                                            <option>501-1000 empleados</option>
+                                            <option>1000+ empleados</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="form-section">
+                        <h3 class="section-title">Información de Contacto</h3>
+                        <div class="row">
+                            
+                            <div class="col-md-6 mb-3">
+                                <label for="email" class="form-label">Email Corporativo *</label>
+                                <input type="email" class="form-control" id="email" placeholder="contacto@tuempresa.com" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="phone" class="form-label">Teléfono *</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="+34 91 123 45 67" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="country" class="form-label">País *</label>
+                                <select class="form-select" id="country" required>
+                                    <option value="">Seleccionar país</option>
+                                    <option>España</option>
+                                    <option>México</option>
+                                    <option>Argentina</option>
+                                    <option>Colombia</option>
+                                    <option>Chile</option>
+                                    <option>Perú</option>
+                                    <option>Otro</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="city" class="form-label">Ciudad *</label>
+                                <input type="text" class="form-control" id="city" placeholder="Ej: Madrid" required>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="address" class="form-label">Dirección</label>
+                                <input type="text" class="form-control" id="address" placeholder="Calle y número">
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="form-section">
+                        <h3 class="section-title">Descripción de la Empresa</h3>
+                        <div class="mb-3">
+                            <label for="companyDescription" class="form-label">Descripción General *</label>
+                            <textarea class="form-control" id="companyDescription" rows="5" placeholder="Describe tu empresa, su misión, visión y los servicios o productos que ofrece..." required></textarea>
+                            <div class="form-text">Esta descripción aparecerá en el perfil público de tu empresa.</div>
+                        </div>
+                       
+                    </div>
+
+                    
+                    <div class="form-section">
+                        <h3 class="section-title">Cultura y Valores Corporativos</h3>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Valores Principales</label>
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" id="valueInnovation">
+                                    <label class="form-check-label" for="valueInnovation">Innovación</label>
+                                </div>
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" id="valueCollaboration">
+                                    <label class="form-check-label" for="valueCollaboration">Colaboración</label>
+                                </div>
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" id="valueTransparency">
+                                    <label class="form-check-label" for="valueTransparency">Transparencia</label>
+                                </div>
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" id="valueQuality">
+                                    <label class="form-check-label" for="valueQuality">Calidad</label>
+                                </div>
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" id="valueDiversity">
+                                    <label class="form-check-label" for="valueDiversity">Diversidad e Inclusión</label>
+                                </div>
+                                <div class="form-check mb-2">
+                                    <input class="form-check-input" type="checkbox" id="valueSustainability">
+                                    <label class="form-check-label" for="valueSustainability">Sostenibilidad</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="workCulture" class="form-label">Cultura Laboral</label>
+                                <textarea class="form-control" id="workCulture" rows="4" placeholder="Describe el ambiente de trabajo, políticas de trabajo remoto, oportunidades de desarrollo..."></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="form-section">
+                        <h3 class="section-title">Redes Sociales</h3>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="linkedin" class="form-label">LinkedIn</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-linkedin"></i></span>
+                                    <input type="url" class="form-control" id="linkedin" placeholder="https://linkedin.com/company/tuempresa">
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="twitter" class="form-label">Twitter</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-twitter"></i></span>
+                                    <input type="url" class="form-control" id="twitter" placeholder="https://twitter.com/tuempresa">
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="facebook" class="form-label">Facebook</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-facebook"></i></span>
+                                    <input type="url" class="form-control" id="facebook" placeholder="https://facebook.com/tuempresa">
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="instagram" class="form-label">Instagram</label>
+                                <div class="input-group">
+                                    <span class="input-group-text"><i class="bi bi-instagram"></i></span>
+                                    <input type="url" class="form-control" id="instagram" placeholder="https://instagram.com/tuempresa">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                    <div class="form-section">
+                        <div class="form-check mb-3">
+                            <input class="form-check-input" type="checkbox" id="termsConditions" required>
+                            <label class="form-check-label" for="termsConditions">
+                                Acepto los <a href="#" class="text-decoration-none">Términos y Condiciones</a> y la <a href="#" class="text-decoration-none">Política de Privacidad</a> de JobPortal *
+                            </label>
+                        </div>
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" id="emailNotifications">
+                            <label class="form-check-label" for="emailNotifications">
+                                Deseo recibir notificaciones por email sobre candidatos y actualizaciones de la plataforma
+                            </label>
+                        </div>
+                    </div>
+
+                    
+                    <div class="form-section bg-light">
+                        <div class="row">
+                            <div class="col-md-6 mb-3 mb-md-0">
+                                <button type="button" class="btn btn-outline-secondary w-100">
+                                    <i class="bi bi-save me-2"></i>Guardar Borrador
+                                </button>
+                            </div>
+                            <div class="col-md-6">
+                                <button type="submit" class="btn btn-success w-100">
+                                    <i class="bi bi-check-circle me-2"></i>Registrar Empresa
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card registration-card">
+                    <div class="form-section">
+                        <h4 class="section-title">¿Qué pasa después?</h4>
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <div class="text-center">
+                                    <div class="mb-3">
+                                        <i class="bi bi-search display-6 text-primary"></i>
+                                    </div>
+                                    <h5>Revisión de Perfil</h5>
+                                    <p class="text-muted small">Nuestro equipo revisará tu información en 24-48 horas</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="text-center">
+                                    <div class="mb-3">
+                                        <i class="bi bi-check-circle display-6 text-success"></i>
+                                    </div>
+                                    <h5>Perfil Aprobado</h5>
+                                    <p class="text-muted small">Tu empresa será visible para miles de candidatos</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="text-center">
+                                    <div class="mb-3">
+                                        <i class="bi bi-briefcase display-6 text-warning"></i>
+                                    </div>
+                                    <h5>Publicar Empleos</h5>
+                                    <p class="text-muted small">Comienza a publicar empleos y encontrar talento</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="mb-4"><i class="bi bi-briefcase-fill me-2"></i>JobPortal</h4>
+                    <p class="mb-4">Conectamos empresas con el mejor talento profesional. Miles de candidatos confían en nosotros para encontrar oportunidades de carrera.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Empleadores</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index-empleador.html">Inicio</a></li>
+                        <li class="mb-2"><a href="publicar-empleo.html">Publicar Empleo</a></li>
+                        <li class="mb-2"><a href="candidatos.html">Buscar Candidatos</a></li>
+                        <li class="mb-2"><a href="registrar-empresa.html">Mi Empresa</a></li>
+                        <li class="mb-2"><a href="#">Planes y Precios</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Recursos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Blog para Empleadores</a></li>
+                        <li class="mb-2"><a href="#">Guías de Contratación</a></li>
+                        <li class="mb-2"><a href="#">Plantillas de Entrevista</a></li>
+                        <li class="mb-2"><a href="#">Centro de Ayuda</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-4">Soporte para Empleadores</h5>
+                    <p class="mb-3">¿Necesitas ayuda con el registro de tu empresa?</p>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Tu correo electrónico">
+                        <button class="btn btn-primary" type="button">Contactar Soporte</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 JobPortal. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-decoration-none me-3">Política de privacidad</a>
+                    <a href="#" class="text-decoration-none">Términos de servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        
+        document.getElementById('logoUpload').addEventListener('click', function() {
+            document.getElementById('logoInput').click();
+        });
+        
+        document.getElementById('logoInput').addEventListener('change', function(e) {
+            if (e.target.files && e.target.files[0]) {
+                const reader = new FileReader();
+                
+                reader.onload = function(e) {
+                    const logoPreview = document.querySelector('.logo-preview');
+                    logoPreview.innerHTML = `<img src="${e.target.result}" alt="Logo de la empresa">`;
+                }
+                
+                reader.readAsDataURL(e.target.files[0]);
+            }
+        });
+        
+        
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+           
+            const requiredFields = document.querySelectorAll('[required]');
+            let isValid = true;
+            
+            requiredFields.forEach(field => {
+                if (!field.value) {
+                    field.classList.add('is-invalid');
+                    isValid = false;
+                } else {
+                    field.classList.remove('is-invalid');
+                }
+            });
+            
+            if (isValid) {
+                
+                alert('¡Tu empresa ha sido registrada exitosamente! Será revisada por nuestro equipo en 24-48 horas.');
+                
+            } else {
+                alert('Por favor, completa todos los campos obligatorios marcados con *.');
+            }
+        });
+    </script>
+</body>
+</html>
