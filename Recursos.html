@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos - JobPortal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/CSS/Recur.css">
+</head>
+<body>
+   
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="/Inicio.html">
+                <img src="IM/image.png" class="logo-img" alt="JobPortal Logo">
+                JobPortal
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Inicio.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Empresas.html">Empresas</a>
+                    </li>
+                     <li class="nav-item">
+                        <a class="nav-link" href="/Recursos.html">Recursos</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <div class="dropdown">
+                        <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <div class="user-icon">
+                                <i class="bi bi-person-fill"></i>
+                            </div>
+                            <span class="d-none d-md-inline">Gaby Diaz</span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="/PerUsu.html"><i class="bi bi-person me-2"></i>Mi Perfil</a></li>
+                            <li><a class="dropdown-item" href="/Postula.html"><i class="bi bi-send me-2"></i>Mis Postulaciones</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-right me-2"></i>Cerrar Sesión</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-5 fw-bold mb-4">Recursos para tu Carrera</h1>
+                    <p class="lead mb-4">Herramientas, consejos y guías para impulsar tu desarrollo profesional y encontrar el trabajo ideal.</p>
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge bg-light text-dark"><i class="bi bi-check-circle me-1"></i> Guías prácticas</span>
+                        <span class="badge bg-light text-dark"><i class="bi bi-play-btn me-1"></i> Videos tutoriales</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="container py-5">
+        <ul class="nav nav-tabs justify-content-center" id="resourcesTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="cv-tab" data-bs-toggle="tab" data-bs-target="#cv" type="button" role="tab">
+                    <i class="bi bi-file-earmark-text me-2"></i>Crear CV
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="interview-tab" data-bs-toggle="tab" data-bs-target="#interview" type="button" role="tab">
+                    <i class="bi bi-camera-video me-2"></i>Preparar Entrevistas
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="development-tab" data-bs-toggle="tab" data-bs-target="#development" type="button" role="tab">
+                    <i class="bi bi-graph-up me-2"></i>Desarrollo Profesional
+                </button>
+            </li>
+        </ul>
+        
+        <div class="tab-content" id="resourcesTabsContent">
+            
+            <!-- para Crear CV -->
+            <div class="tab-pane fade show active" id="cv" role="tabpanel">
+                <div class="resource-section" id="crear-cv">
+                    <div class="row">
+                        <div class="col-lg-8">
+                            <h2 class="section-title">Cómo Crear un CV Efectivo</h2>
+                            <p class="lead mb-4">Tu currículum es tu primera impresión. Aprende a crear uno que destaque y capture la atención de los reclutadores.</p>
+                            
+                            <div class="video-container mb-4">
+                                <iframe src="https://www.youtube.com/embed/toYqGCBi1gM" title="Cómo crear un CV efectivo" allowfullscreen></iframe>
+                            </div>
+                            
+                            <h3 class="mb-3">Pasos para un CV Perfecto</h3>
+                            
+                            <div class="step-card">
+                                <div class="step-number">1</div>
+                                <h4>Estructura Clara y Organizada</h4>
+                                <p>Divide tu CV en secciones claras: Información personal, perfil profesional, experiencia laboral, educación, habilidades y logros.</p>
+                                <ul>
+                                    <li>Usa fuentes profesionales (Arial, Calibri, Times New Roman)</li>
+                                    <li>Mantén un tamaño de fuente entre 10-12 puntos</li>
+                                    <li>Utiliza negritas para títulos y nombres de empresas</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="step-card">
+                                <div class="step-number">2</div>
+                                <h4>Personaliza para Cada Puesto</h4>
+                                <p>Adapta tu CV para cada solicitud de empleo, destacando las experiencias y habilidades más relevantes.</p>
+                                <ul>
+                                    <li>Investiga la empresa y el puesto</li>
+                                    <li>Incluye palabras clave del anuncio de trabajo</li>
+                                    <li>Destaca logros cuantificables</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="step-card">
+                                <div class="step-number">3</div>
+                                <h4>Destaca Logros, No Solo Responsabilidades</h4>
+                                <p>En lugar de listar tus tareas, muestra el impacto que tuviste en tus roles anteriores.</p>
+                                <ul>
+                                    <li>Usa verbos de acción (lideré, implementé, optimicé)</li>
+                                    <li>Incluye números y porcentajes cuando sea posible</li>
+                                    <li>Muestra cómo agregaste valor</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4">
+                            <div class="card resource-card p-4 mt-4">
+                                <div class="resource-icon">
+                                    <i class="bi bi-lightbulb"></i>
+                                </div>
+                                <h4>Consejos Rápidos</h4>
+                                <div class="tip-card">
+                                    <h6>Máximo 2 páginas</h6>
+                                    <p class="small text-muted mb-0">Los reclutadores prefieren CV concisos</p>
+                                </div>
+                                <div class="tip-card">
+                                    <h6>Formato PDF</h6>
+                                    <p class="small text-muted mb-0">Garantiza que se vea igual en todos los dispositivos</p>
+                                </div>
+                                <div class="tip-card">
+                                    <h6>Revisión ortográfica</h6>
+                                    <p class="small text-muted mb-0">Los errores pueden descalificarte inmediatamente</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Entrevis -->
+            <div class="tab-pane fade" id="interview" role="tabpanel">
+                <div class="resource-section" id="preparar-entrevistas">
+                    <div class="row">
+                        <div class="col-lg-8">
+                            <h2 class="section-title">Preparación para Entrevistas</h2>
+                            <p class="lead mb-4">Aprende las técnicas y estrategias para destacar en tus entrevistas de trabajo y conseguir la oferta.</p>
+                            
+                            <div class="video-container mb-4">
+                                <iframe src="https://www.youtube.com/embed/HG68Ymazo18" title="Preparación para entrevistas de trabajo" allowfullscreen></iframe>
+                            </div>
+                            
+                            <h3 class="mb-3">Fases de la Entrevista</h3>
+                            
+                            <div class="step-card">
+                                <div class="step-number">1</div>
+                                <h4>Investigación Previa</h4>
+                                <p>Conoce la empresa, su cultura, productos y el puesto al que aplicas.</p>
+                                <ul>
+                                    <li>Revisa el sitio web de la empresa y sus redes sociales</li>
+                                    <li>Investiga a los entrevistadores en LinkedIn</li>
+                                    <li>Prepara preguntas inteligentes sobre la empresa</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="step-card">
+                                <div class="step-number">2</div>
+                                <h4>Prepara Tus Respuestas</h4>
+                                <p>Anticipa las preguntas comunes y prepara respuestas efectivas.</p>
+                                <ul>
+                                    <li>Practica contar tu experiencia profesional</li>
+                                    <li>Prepara ejemplos de logros usando el método STAR</li>
+                                    <li>Ensayar respuestas para preguntas difíciles</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="step-card">
+                                <div class="step-number">3</div>
+                                <h4>Comunicación No Verbal</h4>
+                                <p>Tu lenguaje corporal comunica tanto como tus palabras.</p>
+                                <ul>
+                                    <li>Mantén contacto visual</li>
+                                    <li>Cuida tu postura</li>
+                                    <li>Sonríe y muestra entusiasmo</li>
+                                    <li>Viste apropiadamente para la empresa</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4">
+                            <div class="card resource-card p-4">
+                                <div class="resource-icon">
+                                    <i class="bi bi-question-circle"></i>
+                                </div>
+                                <h4>Preguntas Comunes</h4>
+                                <p class="text-muted">Prepara respuestas para estas preguntas frecuentes:</p>
+                                <ul class="small">
+                                    <li>Háblame de ti</li>
+                                    <li>¿Cuáles son tus fortalezas y debilidades?</li>
+                                    <li>¿Por qué quieres trabajar aquí?</li>
+                                    <li>¿Dónde te ves en 5 años?</li>
+                                    <li>¿Por qué dejaste tu último trabajo?</li>
+                                </ul>
+                            </div>
+                            
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+           
+            <div class="tab-pane fade" id="development" role="tabpanel">
+                <div class="resource-section" id="desarrollo-profesional">
+                    <div class="row">
+                        <div class="col-lg-8">
+                            <h2 class="section-title">Desarrollo Profesional</h2>
+                            <p class="lead mb-4">Estrategias y recursos para avanzar en tu carrera y desarrollar habilidades para el futuro.</p>
+                            
+                            <div class="video-container mb-4">
+                              
+                                <iframe src="https://www.youtube.com/embed/zC2G-rzG_zY" title="Desarrollo profesional y crecimiento de carrera" allowfullscreen></iframe>
+                            </div>
+                            
+                            <h3 class="mb-3">Planificación de Carrera</h3>
+                            
+                            <div class="step-card">
+                                <div class="step-number">1</div>
+                                <h4>Autoevaluación</h4>
+                                <p>Identifica tus fortalezas, debilidades, intereses y valores profesionales.</p>
+                                <ul>
+                                    <li>Realiza un análisis FODA personal</li>
+                                    <li>Identifica tus habilidades transferibles</li>
+                                    <li>Reflexiona sobre lo que te motiva</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="step-card">
+                                <div class="step-number">2</div>
+                                <h4>Establece Metas Claras</h4>
+                                <p>Define objetivos profesionales a corto, mediano y largo plazo.</p>
+                                <ul>
+                                    <li>Usa el método SMART para definir metas</li>
+                                    <li>Prioriza tus objetivos</li>
+                                    <li>Crea un plan de acción</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="step-card">
+                                <div class="step-number">3</div>
+                                <h4>Desarrollo de Habilidades</h4>
+                                <p>Identifica y desarrolla las habilidades necesarias para alcanzar tus metas.</p>
+                                <ul>
+                                    <li>Habilidades técnicas específicas de tu campo</li>
+                                    <li>Habilidades blandas (comunicación, liderazgo)</li>
+                                    <li>Habilidades digitales</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4">
+                            <div class="card resource-card p-4 mt-4">
+                                <div class="resource-icon">
+                                    <i class="bi bi-people"></i>
+                                </div>
+                                <h4>Networking</h4>
+                                <p class="text-muted">Construye y mantén una red profesional:</p>
+                                <div class="tip-card">
+                                    <h6>Optimiza tu LinkedIn</h6>
+                                    <p class="small text-muted mb-0">Perfil completo y profesional</p>
+                                </div>
+                                <div class="tip-card">
+                                    <h6>Asiste a eventos</h6>
+                                    <p class="small text-muted mb-0">Presenciales y virtuales de tu industria</p>
+                                </div>
+                                <div class="tip-card">
+                                    <h6>Mantén el contacto</h6>
+                                    <p class="small text-muted mb-0">Sigue en contacto con tus conexiones</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="mb-4"><i class="bi bi-briefcase-fill me-2"></i>JobPortal</h4>
+                    <p class="mb-4">Conectamos talento con oportunidades profesionales. Miles de empresas confían en nosotros para encontrar a los mejores candidatos.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Enlaces rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/Inicio.html">Inicio</a></li>
+                        <li class="mb-2"><a href="#">Búsqueda de empleo</a></li>
+                        <li class="mb-2"><a href="#">Publicar empleo</a></li>
+                        <li class="mb-2"><a href="#">Recursos</a></li>
+                        <li class="mb-2"><a href="#">Foros</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Empresas</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Registrar empresa</a></li>
+                        <li class="mb-2"><a href="#">Publicar empleo</a></li>
+                        <li class="mb-2"><a href="#">Buscar candidatos</a></li>
+                        <li class="mb-2"><a href="#">Planes y precios</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 JobPortal. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-decoration-none me-3">Política de privacidad</a>
+                    <a href="#" class="text-decoration-none">Términos de servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+  
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+       
+        document.addEventListener('DOMContentLoaded', function() {
+           
+            const dropdownLinks = document.querySelectorAll('.dropdown-menu a[href^="#"]');
+            
+            dropdownLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    
+                    const dropdown = this.closest('.dropdown-menu');
+                    const dropdownInstance = bootstrap.Dropdown.getInstance(dropdown.previousElementSibling);
+                    if (dropdownInstance) {
+                        dropdownInstance.hide();
+                    }
+                    
+                    
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetTab = document.querySelector(`[data-bs-target="#${targetId}"]`);
+                    
+                    if (targetTab) {
+                        const tab = new bootstrap.Tab(targetTab);
+                        tab.show();
+                        
+                       
+                        setTimeout(() => {
+                            const targetSection = document.getElementById(targetId);
+                            if (targetSection) {
+                                targetSection.scrollIntoView({ behavior: 'smooth' });
+                            }
+                        }, 300);
+                    }
+                });
+            });
+            
+            
+            const tabs = document.querySelectorAll('#resourcesTabs button[data-bs-toggle="tab"]');
+            
+            tabs.forEach(tab => {
+                tab.addEventListener('shown.bs.tab', function(e) {
+                    const targetId = e.target.getAttribute('data-bs-target').substring(1);
+                    history.replaceState(null, null, `#${targetId}`);
+                });
+            });
+            
+            
+            if (window.location.hash) {
+                const hash = window.location.hash.substring(1);
+                const targetTab = document.querySelector(`[data-bs-target="#${hash}"]`);
+                
+                if (targetTab) {
+                    const tab = new bootstrap.Tab(targetTab);
+                    tab.show();
+                }
+            }
+        });
+    </script>
+</body>
+</html>

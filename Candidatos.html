@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Candidatos - JobPortal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/CSS/Candi.css">
+  
+</head>
+<body>
+   
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index-empleador.html">
+                <img src="IM/image.png" class="logo-img" alt="JobPortal Logo">
+                JobPortal
+                <span class="employer-indicator">Empleador</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Empleador.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Suscribir.html">Registrar Empresa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Publicar.html">Publicar Empleo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/FoE.html">Foro</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">
+                    <div class="dropdown">
+                        <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <div class="user-avatar">
+                                <i class="bi bi-building"></i>
+                            </div>
+                            <div class="d-none d-md-block text-start">
+                                <div class="fw-semibold" style="font-size: 0.9rem;">TechCorp Solutions</div>
+                                <div class="text-muted" style="font-size: 0.75rem;">Candidatos</div>
+                            </div>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="/PerfilE.html"><i class="bi bi-building me-2"></i>Perfil de Empresa</a></li>
+                            <li><a class="dropdown-item" href="/Verpu.html"><i class="bi bi-file-text me-2"></i>Mis Publicaciones</a></li>
+                            <li><a class="dropdown-item active" href="/Candidatos.html"><i class="bi bi-people me-2"></i>Candidatos</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-right me-2"></i>Cerrar Sesión</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="dashboard-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-5 fw-bold mb-3">Gestión de Candidatos</h1>
+                    <p class="lead mb-0">Revisa postulaciones, evalúa candidatos y agenda entrevistas</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <div class="d-flex flex-wrap justify-content-lg-end gap-2 mt-3 mt-lg-0">
+                        <span class="metric-badge"><i class="bi bi-check-circle me-1"></i> Plan Premium Activo</span>
+                        <span class="metric-badge"><i class="bi bi-clock me-1"></i> 45 días restantes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="container py-4">
+        <div class="job-header">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h2 class="fw-bold mb-2">Desarrollador Frontend Senior</h2>
+                    <p class="text-muted mb-3">Publicado el 15 Nov 2023 · Expira el 15 Dic 2023</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <div>
+                            <span class="text-muted">Postulaciones:</span>
+                            <strong class="ms-1">45</strong>
+                        </div>
+                        <div>
+                            <span class="text-muted">Favoritos:</span>
+                            <strong class="ms-1">12</strong>
+                        </div>
+                        <div>
+                            <span class="text-muted">Entrevistas:</span>
+                            <strong class="ms-1">8</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <div class="dropdown">
+                        <button class="btn btn-outline-primary dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                            Cambiar empleo
+                        </button>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Desarrollador Frontend Senior</a></li>
+                            <li><a class="dropdown-item" href="#">Diseñador UX/UI</a></li>
+                            <li><a class="dropdown-item" href="#">Desarrollador Backend</a></li>
+                            <li><a class="dropdown-item" href="#">Gerente de Proyecto</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-12">
+                <h3 class="section-title">Candidatos Postulados (45)</h3>
+                
+                
+                <div class="candidate-card">
+                    <div class="row align-items-center">
+                        <div class="col-md-2 col-sm-3">
+                            <div class="candidate-avatar mx-auto mx-md-0">CR</div>
+                        </div>
+                        <div class="col-md-6 col-sm-9">
+                            <h4 class="mb-1">Carlos Rodríguez</h4>
+                            <p class="text-muted mb-2">Desarrollador Frontend Senior · 5 años de experiencia</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="match-score match-high">Coincidencia: 92%</span>
+                                <span class="status-badge status-new">Nuevo</span>
+                            </div>
+                        </div>
+                        <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                            <div class="d-flex flex-column flex-md-row justify-content-md-end gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#candidateModal">Ver Perfil</button>
+                                <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#interviewModal">Agendar Entrevista</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="candidate-card">
+                    <div class="row align-items-center">
+                        <div class="col-md-2 col-sm-3">
+                            <div class="candidate-avatar mx-auto mx-md-0" style="background: linear-gradient(135deg, #2ecc71, #27ae60);">AM</div>
+                        </div>
+                        <div class="col-md-6 col-sm-9">
+                            <h4 class="mb-1">Ana Martínez</h4>
+                            <p class="text-muted mb-2">Diseñadora UX/UI · 4 años de experiencia</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="match-score match-high">Coincidencia: 87%</span>
+                                <span class="status-badge status-reviewed">Revisado</span>
+                            </div>
+                        </div>
+                        <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                            <div class="d-flex flex-column flex-md-row justify-content-md-end gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#candidateModal">Ver Perfil</button>
+                                <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#interviewModal">Agendar Entrevista</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="candidate-card">
+                    <div class="row align-items-center">
+                        <div class="col-md-2 col-sm-3">
+                            <div class="candidate-avatar mx-auto mx-md-0" style="background: linear-gradient(135deg, #9b59b6, #8e44ad);">LG</div>
+                        </div>
+                        <div class="col-md-6 col-sm-9">
+                            <h4 class="mb-1">Laura González</h4>
+                            <p class="text-muted mb-2">Desarrolladora Frontend · 3 años de experiencia</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="match-score match-medium">Coincidencia: 76%</span>
+                                <span class="status-badge status-interview">Entrevista Programada</span>
+                            </div>
+                        </div>
+                        <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                            <div class="d-flex flex-column flex-md-row justify-content-md-end gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#candidateModal">Ver Perfil</button>
+                                <button class="btn btn-outline-secondary btn-sm">Ver Entrevista</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="candidate-card">
+                    <div class="row align-items-center">
+                        <div class="col-md-2 col-sm-3">
+                            <div class="candidate-avatar mx-auto mx-md-0" style="background: linear-gradient(135deg, #e74c3c, #c0392b);">MP</div>
+                        </div>
+                        <div class="col-md-6 col-sm-9">
+                            <h4 class="mb-1">Miguel Pérez</h4>
+                            <p class="text-muted mb-2">Desarrollador Frontend Junior · 1 año de experiencia</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="match-score match-low">Coincidencia: 58%</span>
+                                <span class="status-badge status-rejected">Rechazado</span>
+                            </div>
+                        </div>
+                        <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                            <div class="d-flex flex-column flex-md-row justify-content-md-end gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#candidateModal">Ver Perfil</button>
+                                <button class="btn btn-outline-secondary btn-sm" disabled>Reconsiderar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="candidate-card">
+                    <div class="row align-items-center">
+                        <div class="col-md-2 col-sm-3">
+                            <div class="candidate-avatar mx-auto mx-md-0" style="background: linear-gradient(135deg, #f39c12, #e67e22);">SR</div>
+                        </div>
+                        <div class="col-md-6 col-sm-9">
+                            <h4 class="mb-1">Sofía Ramírez</h4>
+                            <p class="text-muted mb-2">Desarrolladora Frontend · 6 años de experiencia</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="match-score match-high">Coincidencia: 94%</span>
+                                <span class="status-badge status-hired">Contratado</span>
+                            </div>
+                        </div>
+                        <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                            <div class="d-flex flex-column flex-md-row justify-content-md-end gap-2">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#candidateModal">Ver Perfil</button>
+                                <button class="btn btn-success btn-sm" disabled>Contratado</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                
+            </div>
+        </div>
+    </section>
+
+    
+    
+    <div class="modal fade" id="candidateModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Perfil del Candidato</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row mb-4">
+                    <div class="col-md-3 text-center">
+                        <div class="candidate-avatar mx-auto mb-3" style="width: 80px; height: 80px; font-size: 1.8rem;">CR</div>
+                        <h5>Carlos Rodríguez</h5>
+                        <p class="text-muted">Desarrollador Frontend Senior</p>
+                        <span class="match-score match-high">Coincidencia: 92%</span>
+                        
+                        
+                        <div class="profile-stats mt-3">
+                            <div class="stat-item">
+                                <div class="stat-number">12</div>
+                                <div class="stat-label">Postulaciones</div>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number">5</div>
+                                <div class="stat-label">Entrevistas</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-9">
+                        
+                        <h6 class="section-title-modal mb-3">Información Personal</h6>
+                        <div class="row mb-3">
+                            <div class="col-sm-6">
+                                <p><i class="bi bi-person me-2"></i><strong>Nombre:</strong> Carlos Rodríguez</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p><i class="bi bi-envelope me-2"></i><strong>Email:</strong> carlos.rodriguez@email.com</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p><i class="bi bi-telephone me-2"></i><strong>Teléfono:</strong> +34 612 345 678</p>
+                            </div>
+                            <div class="col-sm-6">
+                                <p><i class="bi bi-geo-alt me-2"></i><strong>Ubicación:</strong> Madrid, España</p>
+                            </div>
+                            <div class="col-12">
+                                <p><i class="bi bi-linkedin me-2"></i><strong>LinkedIn:</strong> linkedin.com/in/carlosrodriguez</p>
+                            </div>
+                        </div>
+
+                        
+                        <h6 class="section-title-modal mb-3">Biografía Profesional</h6>
+                        <div class="mb-4">
+                            <p class="small">Desarrollador Frontend con 5 años de experiencia especializado en React, TypeScript y arquitecturas de aplicaciones web escalables. Apasionado por crear experiencias de usuario excepcionales y optimizar el rendimiento de aplicaciones.</p>
+                        </div>
+
+                        <h6 class="section-title-modal mb-3">Formación Académica</h6>
+                        <div class="mb-4">
+                            <div class="education-item mb-3">
+                                <h6 class="mb-1">Ingeniería en Informática</h6>
+                                <p class="text-muted mb-1">Universidad Politécnica de Madrid</p>
+                                <p class="text-muted small mb-2">2015 - 2019</p>
+                                <p class="small">Especialización en desarrollo de software y arquitecturas de sistemas. Proyecto final: Plataforma de e-learning con React y Node.js.</p>
+                            </div>
+                            
+                            <div class="education-item">
+                                <h6 class="mb-1">Bootcamp Desarrollo Full Stack</h6>
+                                <p class="text-muted mb-1">Ironhack Madrid</p>
+                                <p class="text-muted small mb-2">2020 - 2021</p>
+                                <p class="small">Programa intensivo de desarrollo web con enfoque en JavaScript, React, Node.js y bases de datos.</p>
+                            </div>
+                        </div>
+
+                        
+                        <h6 class="section-title-modal mb-3">Áreas de Especialización</h6>
+                        <div class="mb-4">
+                            <div class="mb-2">
+                                <strong>Carrera Principal:</strong> Informática
+                            </div>
+                            <div>
+                                <strong>Especialidades:</strong>
+                                <div class="d-flex flex-wrap gap-2 mt-2">
+                                    <span class="badge bg-primary">Desarrollo Frontend</span>
+                                    <span class="badge bg-primary">React</span>
+                                    <span class="badge bg-primary">TypeScript</span>
+                                    <span class="badge bg-primary">UX/UI</span>
+                                    <span class="badge bg-primary">JavaScript</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#interviewModal" data-bs-dismiss="modal">
+                    <i class="bi bi-calendar-plus me-2"></i>Agendar Entrevista
+                </button>
+                <button type="button" class="btn btn-outline-success">
+                    <i class="bi bi-download me-2"></i>Ver CV
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+    
+    <!-- Aca para cuando se agende la entrevista  -->
+    <div class="modal fade interview-modal" id="interviewModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title text-white">Agendar Entrevista</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label class="form-label">Candidato</label>
+                        <input type="text" class="form-control" value="Carlos Rodríguez" readonly>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Puesto</label>
+                        <input type="text" class="form-control" value="Desarrollador Frontend Senior" readonly>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Fecha</label>
+                        <input type="date" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Hora</label>
+                        <input type="time" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Modalidad</label>
+                        <select class="form-select">
+                            <option selected>Presencial</option>
+                            <option>Virtual (Videollamada)</option>
+                            <option>Telefónica</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Entrevistadores</label>
+                        <select class="form-select" multiple>
+                            <option selected>Gabriela Diaz (Ingeniera de Software)</option>
+                            <option selected>Victor Arevalo (Líder Técnico)</option>
+                            <option>Emilio Balle (Gerente de Proyecto)</option>
+                        </select>
+                        <div class="form-text">Mantén presionada la tecla Ctrl para seleccionar múltiples opciones</div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Notas adicionales</label>
+                        <textarea class="form-control" rows="3" placeholder="Agregar detalles sobre la entrevista..."></textarea>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-success">Confirmar Entrevista</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="mb-4"><i class="bi bi-briefcase-fill me-2"></i>JobPortal</h4>
+                    <p class="mb-4">Conectamos empresas con el mejor talento profesional. Miles de candidatos confían en nosotros para encontrar oportunidades de carrera.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Empleadores</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index-empleador.html">Inicio</a></li>
+                        <li class="mb-2"><a href="publicar-empleo.html">Publicar Empleo</a></li>
+                        <li class="mb-2"><a href="candidatos.html">Buscar Candidatos</a></li>
+                        <li class="mb-2"><a href="registrar-empresa.html">Mi Empresa</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Recursos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Guías de Contratación</a></li>
+                        <li class="mb-2"><a href="#">Plantillas de Entrevista</a></li>
+                        <li class="mb-2"><a href="#">Centro de Ayuda</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 JobPortal. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-decoration-none me-3">Política de privacidad</a>
+                    <a href="#" class="text-decoration-none">Términos de servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+       
+        document.addEventListener('DOMContentLoaded', function() {
+         
+            const statusBadges = document.querySelectorAll('.status-badge');
+            
+            statusBadges.forEach(badge => {
+                badge.addEventListener('click', function() {
+                    const currentStatus = this.textContent;
+                    const newStatus = prompt(`Cambiar estado de "${currentStatus}" a:`, currentStatus);
+                    
+                    if (newStatus && newStatus !== currentStatus) {
+                        this.textContent = newStatus;
+                        
+                        this.className = 'status-badge';
+                        if (newStatus.toLowerCase().includes('nuevo')) {
+                            this.classList.add('status-new');
+                        } else if (newStatus.toLowerCase().includes('revisado')) {
+                            this.classList.add('status-reviewed');
+                        } else if (newStatus.toLowerCase().includes('entrevista')) {
+                            this.classList.add('status-interview');
+                        } else if (newStatus.toLowerCase().includes('contratado')) {
+                            this.classList.add('status-hired');
+                        } else if (newStatus.toLowerCase().includes('rechazado')) {
+                            this.classList.add('status-rejected');
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

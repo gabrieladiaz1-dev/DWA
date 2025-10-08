@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Publicaciones - JobPortal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+     <link rel="stylesheet" href="/CSS/Verpu.css">
+   
+</head>
+<body>
+   
+    <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index-empleador.html">
+                <img src="IM/image.png" class="logo-img" alt="JobPortal Logo">
+                JobPortal
+                <span class="employer-indicator">Empleador</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Empleador.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Suscribir.html">Registrar Empresa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/Publicar.html">Publicar Empleo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/FoE.html">Foro</a>
+                    </li>
+                </ul>
+                <div class="d-flex align-items-center">  
+                    <div class="dropdown">
+                        <a class="d-flex align-items-center text-decoration-none dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <div class="user-avatar">
+                                <i class="bi bi-building"></i>
+                            </div>
+                            <div class="d-none d-md-block text-start">
+                                <div class="fw-semibold" style="font-size: 0.9rem;">TechCorp Solutions</div>
+                                <div class="text-muted" style="font-size: 0.75rem;">Publicaciones</div>
+                            </div>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="/PerfilE.html"><i class="bi bi-building me-2"></i>Perfil de Empresa</a></li>
+                            <li><a class="dropdown-item active" href="/Publicaciones.html"><i class="bi bi-file-text me-2"></i>Mis Publicaciones</a></li>
+                            <li><a class="dropdown-item" href="/Candidatos.html"><i class="bi bi-people me-2"></i>Candidatos</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#"><i class="bi bi-box-arrow-right me-2"></i>Cerrar Sesión</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    
+    <section class="dashboard-header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-5 fw-bold mb-3">Mis Publicaciones</h1>
+                    <p class="lead mb-0">Revisa y gestiona todos tus empleos publicados</p>
+                </div>
+                <div class="col-lg-4 text-lg-end">
+                    <div class="d-flex flex-wrap justify-content-lg-end gap-2 mt-3 mt-lg-0">
+                        <span class="metric-badge"><i class="bi bi-check-circle me-1"></i> Plan Premium Activo</span>
+                        <span class="metric-badge"><i class="bi bi-clock me-1"></i> 45 días restantes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="container py-4">
+        
+        <div class="row g-4 mb-5">
+            <div class="col-md-3 col-sm-6">
+                <div class="card stats-card stats-card-primary h-100">
+                    <div class="card-body p-4">
+                        <div class="stats-icon stats-icon-primary">
+                            <i class="bi bi-briefcase"></i>
+                        </div>
+                        <div class="stats-number">12</div>
+                        <p class="text-muted mb-0">Total Publicados</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="card stats-card stats-card-success h-100">
+                    <div class="card-body p-4">
+                        <div class="stats-icon stats-icon-success">
+                            <i class="bi bi-play-circle"></i>
+                        </div>
+                        <div class="stats-number">8</div>
+                        <p class="text-muted mb-0">Activos</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="card stats-card stats-card-warning h-100">
+                    <div class="card-body p-4">
+                        <div class="stats-icon stats-icon-warning">
+                            <i class="bi bi-pause-circle"></i>
+                        </div>
+                        <div class="stats-number">2</div>
+                        <p class="text-muted mb-0">Pausados</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="card stats-card stats-card-info h-100">
+                    <div class="card-body p-4">
+                        <div class="stats-icon stats-icon-info">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <div class="stats-number">245</div>
+                        <p class="text-muted mb-0">Total Postulaciones</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="filter-card mb-4">
+            <div class="row g-3 align-items-end">
+                <div class="col-md-3">
+                    <label class="form-label">Estado</label>
+                    <select class="form-select">
+                        <option selected>Todos los estados</option>
+                        <option>Activo</option>
+                        <option>Pausado</option>
+                        <option>Cerrado</option>
+                        <option>Expirado</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">Categoría</label>
+                    <select class="form-select">
+                        <option selected>Todas las categorías</option>
+                        <option>Tecnología</option>
+                        <option>Diseño</option>
+                        <option>Marketing</option>
+                        <option>Ventas</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="form-label">Ordenar por</label>
+                    <select class="form-select">
+                        <option selected>Más reciente</option>
+                        <option>Más antiguo</option>
+                        <option>Más postulaciones</option>
+                        <option>Menos postulaciones</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <a href="/Publicar.html" class="btn btn-primary w-100">
+                        <i class="bi bi-plus-circle me-2"></i>Nueva Publicación
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-12">
+                <h3 class="section-title">Tus Empleos Publicados</h3>
+                
+               
+                <div class="job-card">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div>
+                            <span class="job-status status-active">Activo</span>
+                            <span class="metric-badge">45 postulaciones</span>
+                        </div>
+                        <div class="dropdown">
+                            <button class="btn btn-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                <i class="bi bi-three-dots"></i>
+                            </button>
+                              <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="/Publicar.html?edit=4"><i class="bi bi-pencil me-2"></i>Editar</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-trash me-2"></i>Eliminar</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="mb-1">Desarrollador Frontend Senior</h4>
+                                    <p class="text-muted mb-2">TechCorp · Madrid, España</p>
+                                </div>
+                                <span class="job-type job-type-fulltime">Tiempo completo</span>
+                            </div>
+                            <p class="mb-3">Buscamos desarrollador frontend con experiencia en React, TypeScript y metodologías ágiles para unirse a nuestro equipo de producto.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="text-muted me-3"><i class="bi bi-calendar me-1"></i> Publicado hace 2 días</span>
+                                    <span class="text-muted"><i class="bi bi-currency-euro me-1"></i> 45,000 - 55,000</span>
+                                </div>
+                                <div>
+                                     <a href="/Candidatos.html" class="btn btn-outline-primary btn-sm me-2">Candidatos</a>
+                                    <a href="/Publicar.html?edit=1" class="btn btn-primary btn-sm">Editar publicación</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="job-card">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div>
+                            <span class="job-status status-active">Activo</span>
+                            <span class="metric-badge">28 postulaciones</span>
+                        </div>
+                        <div class="dropdown">
+                            <button class="btn btn-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                <i class="bi bi-three-dots"></i>
+                            </button>
+                              <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="/Publicar.html?edit=4"><i class="bi bi-pencil me-2"></i>Editar</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-trash me-2"></i>Eliminar</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="mb-1">Diseñador UX/UI</h4>
+                                    <p class="text-muted mb-2">TechCorp · Barcelona, España</p>
+                                </div>
+                                <span class="job-type job-type-remote">Remoto</span>
+                            </div>
+                            <p class="mb-3">Estamos buscando un diseñador UX/UI creativo con experiencia en diseño de interfaces para aplicaciones web y móviles. Dominio de Figma y Adobe Creative Suite.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="text-muted me-3"><i class="bi bi-calendar me-1"></i> Publicado hace 5 días</span>
+                                    <span class="text-muted"><i class="bi bi-currency-euro me-1"></i> 38,000 - 48,000</span>
+                                </div>
+                                <div>
+                                     <a href="/Candidatos.html" class="btn btn-outline-primary btn-sm me-2">Candidatos</a>
+                                    <a href="/Publicar.html?edit=2" class="btn btn-primary btn-sm">Editar publicación</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="job-card">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div>
+                            <span class="job-status status-paused">Pausado</span>
+                            <span class="metric-badge">32 postulaciones</span>
+                        </div>
+                        <div class="dropdown">
+                            <button class="btn btn-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                <i class="bi bi-three-dots"></i>
+                            </button>
+                             <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="/Publicar.html?edit=4"><i class="bi bi-pencil me-2"></i>Editar</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-trash me-2"></i>Eliminar</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="mb-1">Desarrollador Backend</h4>
+                                    <p class="text-muted mb-2">TechCorp · Remoto</p>
+                                </div>
+                                <span class="job-type job-type-fulltime">Tiempo completo</span>
+                            </div>
+                            <p class="mb-3">Buscamos desarrollador backend con experiencia en Node.js, Python y bases de datos. Conocimientos en arquitectura de microservicios y AWS.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="text-muted me-3"><i class="bi bi-calendar me-1"></i> Publicado hace 1 semana</span>
+                                    <span class="text-muted"><i class="bi bi-currency-euro me-1"></i> 50,000 - 60,000</span>
+                                </div>
+                                <div>
+                                     <a href="/Candidatos.html" class="btn btn-outline-primary btn-sm me-2">Candidatos</a>
+                                    <a href="/Publicar.html?edit=3" class="btn btn-primary btn-sm">Editar publicación</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="job-card">
+                    <div class="d-flex justify-content-between align-items-start mb-3">
+                        <div>
+                            <span class="job-status status-closed">Expirado</span>
+                            <span class="metric-badge">18 postulaciones</span>
+                        </div>
+                        <div class="dropdown">
+                            <button class="btn btn-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                <i class="bi bi-three-dots"></i>
+                            </button>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="/Publicar.html?edit=4"><i class="bi bi-pencil me-2"></i>Editar</a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item text-danger" href="#"><i class="bi bi-trash me-2"></i>Eliminar</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="d-flex justify-content-between align-items-start">
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h4 class="mb-1">Gerente de Proyecto</h4>
+                                    <p class="text-muted mb-2">TechCorp · Valencia, España</p>
+                                </div>
+                                <span class="job-type job-type-fulltime">Tiempo completo</span>
+                            </div>
+                            <p class="mb-3">Buscamos gerente de proyecto con experiencia en metodologías ágiles y gestión de equipos multidisciplinarios. Certificación PMP o Scrum Master será valorada.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div>
+                                    <span class="text-muted me-3"><i class="bi bi-calendar me-1"></i> Publicado hace 3 semanas</span>
+                                    <span class="text-muted"><i class="bi bi-currency-euro me-1"></i> 55,000 - 65,000</span>
+                                </div>
+                                <div>
+                                    <a href="/Candidatos.html" class="btn btn-outline-primary btn-sm me-2">Candidatos</a>
+                                    <a href="/Publicar.html?edit=4" class="btn btn-primary btn-sm">Editar publicación</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h4 class="mb-4"><i class="bi bi-briefcase-fill me-2"></i>JobPortal</h4>
+                    <p class="mb-4">Conectamos empresas con el mejor talento profesional. Miles de candidatos confían en nosotros para encontrar oportunidades de carrera.</p>
+                    <div class="d-flex">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Empleadores</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index-empleador.html">Inicio</a></li>
+                        <li class="mb-2"><a href="publicar-empleo.html">Publicar Empleo</a></li>
+                        <li class="mb-2"><a href="candidatos.html">Buscar Candidatos</a></li>
+                        <li class="mb-2"><a href="registrar-empresa.html">Mi Empresa</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Recursos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Guías de Contratación</a></li>
+                        <li class="mb-2"><a href="#">Plantillas de Entrevista</a></li>
+                        <li class="mb-2"><a href="#">Centro de Ayuda</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4 bg-light">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 JobPortal. Todos los derechos reservados.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="text-decoration-none me-3">Política de privacidad</a>
+                    <a href="#" class="text-decoration-none">Términos de servicio</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+       
+        document.addEventListener('DOMContentLoaded', function() {
+          
+            const editButtons = document.querySelectorAll('a[href^="/Publicar.html?edit="]');
+            editButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                   
+                    console.log('Editando publicación:', this.getAttribute('href').split('=')[1]);
+                  
+                });
+            });
+        });
+    </script>
+</body>
+</html>
